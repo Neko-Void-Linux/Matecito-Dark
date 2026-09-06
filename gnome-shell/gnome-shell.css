@@ -69,7 +69,7 @@
 .ripple-pointer-location {
   width: 48px;
   height: 48px;
-  border-radius: 24px;
+  border-radius: 0;
   background-color: rgba(238, 243, 230, 0.3);
   box-shadow: 0 0 2px 2px #d6e2c4;
 }
@@ -91,7 +91,7 @@
 }
 
 .shell-link {
-  border-radius: 12px;
+  border-radius: 0;
   color: #8da383;
 }
 
@@ -226,13 +226,13 @@
 .button {
   min-height: 20px;
   padding: 6px 12px;
-  border-radius: 12px;
+  border-radius: 0;
   border: none;
 }
 
 .icon-button, .background-app-item .close-button, .message-notification-group .message-collapse-button, .message .message-header .message-expand-button,
 .message .message-header .message-close-button {
-  border-radius: 9999px;
+  border-radius: 0;
   padding: 6px;
   min-height: 1.091em;
 }
@@ -312,17 +312,17 @@
   box-shadow: 0 0 2px 2px #d6e2c4;
   width: 52px;
   height: 52px;
-  border-radius: 0 0 52px 0;
+  border-radius: 0;
 }
 
 .ripple-box:rtl {
-  border-radius: 0 0 0 52px;
+  border-radius: 0;
 }
 
 /* Modal Dialogs */
 .candidate-popup-content, .modal-dialog {
   background-color: #1e2320;
-  border-radius: 21px;
+  border-radius: 0;
   box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35);
 }
 
@@ -360,7 +360,7 @@
   padding: 6px !important;
   margin: 3px !important;
   border: none !important;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .modal-dialog-linked-button:first-child {
@@ -533,7 +533,7 @@
 
 .audio-selection-device {
   border: 1px solid rgba(211, 205, 195, 0.12);
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .audio-selection-device:hover, .audio-selection-device:focus {
@@ -567,7 +567,7 @@ StEntry,
   min-height: 20px;
   padding: 6px 12px;
   margin: 2px;
-  border-radius: 12px;
+  border-radius: 0;
   color: #d3cdc3;
   caret-color: #d3cdc3;
   selection-background-color: #8da383;
@@ -629,16 +629,16 @@ StEntry StLabel.hint-text,
 }
 
 .hotplug-notification-item:first-child {
-  border-radius: 0 0 0 12px;
+  border-radius: 0;
 }
 
 .hotplug-notification-item:last-child {
   border-right-width: 0;
-  border-radius: 0 0 12px 0;
+  border-radius: 0;
 }
 
 .hotplug-notification-item:first-child:last-child {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 .hotplug-notification-item-icon {
@@ -647,7 +647,7 @@ StEntry StLabel.hint-text,
 }
 
 .candidate-popup-boxpointer {
-  -arrow-border-radius: 2px;
+  -arrow-border-radius: 0;
   -arrow-background-color: transparent;
   -arrow-border-width: 0;
   -arrow-border-color: transparent;
@@ -662,7 +662,7 @@ StEntry StLabel.hint-text,
   margin: 3px 8px;
   padding: 6px;
   spacing: 6px;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .candidate-index {
@@ -677,7 +677,7 @@ StEntry StLabel.hint-text,
 .candidate-box {
   padding: 0.3em 0.5em 0.3em 0.5em;
   margin-right: 2px;
-  border-radius: 6px;
+  border-radius: 0;
   color: rgba(211, 205, 195, 0.7);
 }
 
@@ -714,12 +714,12 @@ StEntry StLabel.hint-text,
 
 .candidate-page-button {
   padding: 4px 8px;
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 .candidate-page-button-previous,
 .candidate-page-button-next {
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 .candidate-page-button-icon {
@@ -753,7 +753,7 @@ StEntry StLabel.hint-text,
   min-height: 1.2em;
   min-width: 1.2em;
   padding: 0 !important;
-  border-radius: 15px;
+  border-radius: 0;
   border: none;
   color: rgba(211, 205, 195, 0.7);
   background-color: #707070;
@@ -815,7 +815,7 @@ StEntry StLabel.hint-text,
 
 .keyboard-subkeys {
   color: inherit;
-  -arrow-border-radius: 18px;
+  -arrow-border-radius: 0;
   -arrow-background-color: #343332;
   -arrow-border-width: 0;
   -arrow-border-color: transparent;
@@ -864,7 +864,7 @@ StEntry StLabel.hint-text,
   selected-color: rgba(30, 35, 32, 0.87);
   padding: 4px 8px;
   min-height: 26px;
-  border-radius: 9999px;
+  border-radius: 0;
   caret-color: rgba(30, 35, 32, 0.87);
   background-color: rgba(211, 205, 195, 0.04);
   border-radius: 0;
@@ -964,7 +964,7 @@ StEntry StLabel.hint-text,
 .unlock-dialog .switch-user-button,
 .unlock-dialog .login-dialog-session-list-button {
   padding: 0;
-  border-radius: 100px;
+  border-radius: 0;
   width: 32px;
   height: 32px;
   border: none;
@@ -1058,7 +1058,7 @@ StEntry StLabel.hint-text,
 }
 
 .login-dialog-user-list-item {
-  border-radius: 18px;
+  border-radius: 0;
   padding: 6px;
   color: rgba(211, 205, 195, 0.7);
 }
@@ -1141,7 +1141,7 @@ StEntry StLabel.hint-text,
   padding: 0;
   spacing: 6px;
   margin: 6px;
-  border-radius: 20px;
+  border-radius: 0;
   box-shadow: 0 3px 8px 0 rgba(0, 0, 0, 0.25);
   color: #d3cdc3;
 }
@@ -1149,7 +1149,7 @@ StEntry StLabel.hint-text,
 #LookingGlassDialog > #Toolbar {
   padding: 0 6px;
   border: none;
-  border-radius: 20px 20px 0 0;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.04);
   box-shadow: inset 0 -1px 0 rgba(211, 205, 195, 0.12);
   spacing: 6px;
@@ -1247,7 +1247,7 @@ StEntry StLabel.hint-text,
 .lg-obj-inspector-button {
   padding: 0 16px;
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .lg-obj-inspector-button:hover {
@@ -1267,7 +1267,7 @@ StEntry StLabel.hint-text,
 
 .lg-extension {
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.04);
   color: rgba(211, 205, 195, 0.7);
   padding: 12px;
@@ -1292,7 +1292,7 @@ StEntry StLabel.hint-text,
   color: rgba(211, 205, 195, 0.7);
   background: #272e2a;
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
   padding: 6px;
   margin: 5px 8px 11px;
   box-shadow: 0 3px 8px 0 rgba(0, 0, 0, 0.25);
@@ -1322,13 +1322,13 @@ StEntry StLabel.hint-text,
 .select-area-rubberband {
   background-color: rgba(141, 163, 131, 0.3);
   border: 1px solid #8da383;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .user-icon {
   background-size: contain;
   color: rgba(211, 205, 195, 0.7);
-  border-radius: 9999px;
+  border-radius: 0;
   border: none;
   box-shadow: none;
   icon-size: 64px;
@@ -1344,7 +1344,7 @@ StEntry StLabel.hint-text,
 
 .user-icon StIcon {
   background-color: #d3cdc3;
-  border-radius: 9999px;
+  border-radius: 0;
   padding: 12px;
   width: 40px;
   height: 40px;
@@ -1430,7 +1430,7 @@ StEntry StLabel.hint-text,
   border: none;
   padding: 0;
   background-color: rgba(211, 205, 195, 0.04);
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .nm-dialog-item {
@@ -1476,7 +1476,7 @@ StEntry StLabel.hint-text,
   border: none;
   box-shadow: 0 3px 8px 0 rgba(0, 0, 0, 0.25);
   margin: 5px 8px 11px;
-  border-radius: 18px;
+  border-radius: 0;
   padding: 12px;
 }
 
@@ -1491,7 +1491,7 @@ StEntry StLabel.hint-text,
 
 .osd-window .level {
   height: 2px;
-  border-radius: 2px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.12);
   color: #d3cdc3;
   -barlevel-height: 2px;
@@ -1505,7 +1505,7 @@ StEntry StLabel.hint-text,
 
 .osd-window .level-bar {
   background-color: white;
-  border-radius: 2px;
+  border-radius: 0;
 }
 
 .pad-osd-window {
@@ -1580,7 +1580,7 @@ StEntry StLabel.hint-text,
   font-weight: bold;
   color: rgba(211, 205, 195, 0.7);
   transition-duration: 150ms;
-  border-radius: 12px;
+  border-radius: 0;
   text-shadow: none;
   box-shadow: none;
   border: 3px solid transparent;
@@ -1592,7 +1592,7 @@ StEntry StLabel.hint-text,
 
 #panel .panel-button.clock-display .clock {
   transition-duration: 150ms;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 #panel .panel-button:hover {
@@ -1660,7 +1660,7 @@ StEntry StLabel.hint-text,
 }
 
 #panel .panel-button#panelActivities .workspace-dot {
-  border-radius: 9999px;
+  border-radius: 0;
   min-width: 8px;
   min-height: 8px;
   background-color: #d3cdc3;
@@ -1736,7 +1736,7 @@ StEntry StLabel.hint-text,
 
 /* Popovers/Menus */
 .popup-menu-boxpointer {
-  -arrow-border-radius: 18px;
+  -arrow-border-radius: 0;
   -arrow-background-color: transparent;
   -arrow-border-width: 0;
   -arrow-border-color: transparent;
@@ -1750,7 +1750,7 @@ StEntry StLabel.hint-text,
   min-width: 12em;
   color: rgba(211, 205, 195, 0.7) !important;
   padding: 0;
-  border-radius: 30px;
+  border-radius: 0;
   box-shadow: 0 3px 5px -2px rgba(0, 0, 0, 0.18);
   margin: 6px 6px 8px;
 }
@@ -1758,7 +1758,7 @@ StEntry StLabel.hint-text,
 .popup-menu .popup-menu-content {
   padding: 6px;
   background-color: #1e2320;
-  border-radius: 12px;
+  border-radius: 0;
   margin: 0;
   border: 1px solid rgba(30, 35, 32, 0.75);
   box-shadow: inset 0 0 0 1px rgba(211, 205, 195, 0.1);
@@ -1768,7 +1768,7 @@ StEntry StLabel.hint-text,
   spacing: 6px;
   color: rgba(211, 205, 195, 0.7) !important;
   text-shadow: none;
-  border-radius: 12px;
+  border-radius: 0;
   margin: 0;
   transition-duration: 100ms;
   background-color: transparent;
@@ -1779,7 +1779,7 @@ StEntry StLabel.hint-text,
   box-shadow: none;
   color: #d3cdc3 !important;
   background-color: rgba(211, 205, 195, 0.12) !important;
-  border-radius: 12px 12px 0 0 !important;
+  border-radius: 0;
 }
 
 .popup-menu .popup-menu-item:checked:focus, .popup-menu .popup-menu-item:checked:hover, .popup-menu .popup-menu-item:checked.selected {
@@ -1817,7 +1817,7 @@ StEntry StLabel.hint-text,
   border: none;
   box-shadow: none;
   margin: 0;
-  border-radius: 0 0 12px 12px !important;
+  border-radius: 0;
 }
 
 .popup-menu .popup-sub-menu .popup-menu-item {
@@ -1942,7 +1942,7 @@ StEntry StLabel.hint-text,
   border: none;
   background-color: #1e2320;
   color: #d3cdc3;
-  border-radius: 18px;
+  border-radius: 0;
 }
 
 .unlock-dialog-notifications-container .notification.critical,
@@ -1959,7 +1959,7 @@ StEntry StLabel.hint-text,
   padding: 0 6px;
   color: rgba(30, 35, 32, 0.87);
   background-color: #8da383;
-  border-radius: 9999px;
+  border-radius: 0;
   margin-right: 12px;
 }
 
@@ -2003,14 +2003,14 @@ StScrollView StScrollBar {
 }
 
 StScrollBar StBin#trough {
-  border-radius: 9999px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.12);
   margin: 3px;
 }
 
 StScrollBar StButton#vhandle,
 StScrollBar StButton#hhandle {
-  border-radius: 9999px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.5);
   border: 3px solid transparent;
   margin: 3px;
@@ -2033,7 +2033,7 @@ StScrollBar StButton#hhandle:active {
   padding: 0 12px;
   color: rgba(211, 205, 195, 0.7);
   transition-duration: 150ms;
-  border-radius: 12px;
+  border-radius: 0;
   caret-color: #d3cdc3;
   selection-background-color: rgba(211, 205, 195, 0.12);
   selected-color: rgba(30, 35, 32, 0.87) !important;
@@ -2115,7 +2115,7 @@ StScrollBar StButton#hhandle:active {
 
 .switcher-list .item-box {
   padding: 8px;
-  border-radius: 12px;
+  border-radius: 0;
   border: 1px solid transparent;
   background-color: transparent;
 }
@@ -2189,15 +2189,15 @@ StScrollBar StButton#hhandle:active {
 }
 
 .tile-preview-left.on-primary {
-  border-radius: 13px 0 0 0;
+  border-radius: 0;
 }
 
 .tile-preview-right.on-primary {
-  border-radius: 0 13px 0 0;
+  border-radius: 0;
 }
 
 .tile-preview-left.tile-preview-right.on-primary {
-  border-radius: 13px 13px 0 0;
+  border-radius: 0;
 }
 
 /* Workspace Switcher */
@@ -2218,7 +2218,7 @@ StScrollBar StButton#hhandle:active {
   height: 50px;
   background-size: 32px;
   background: rgba(211, 205, 195, 0.12);
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .ws-switcher-active-up,
@@ -2228,7 +2228,7 @@ StScrollBar StButton#hhandle:active {
   height: 52px;
   background-color: #8da383;
   color: rgba(30, 35, 32, 0.87);
-  border-radius: 15px;
+  border-radius: 0;
   border: none;
 }
 
@@ -2246,7 +2246,7 @@ StScrollBar StButton#hhandle:active {
 
 .overview-tile, .grid-search-result {
   color: rgba(211, 205, 195, 0.7);
-  border-radius: 30px;
+  border-radius: 0;
   padding: 6px;
   border: none;
   transition-duration: 100ms;
@@ -2269,13 +2269,13 @@ StScrollBar StButton#hhandle:active {
 
 .app-folder {
   background-color: rgba(211, 205, 195, 0.12);
-  border-radius: 30px;
+  border-radius: 0;
   color: rgba(211, 205, 195, 0.7);
 }
 
 .app-folder .overview-icon {
   background-color: transparent;
-  border-radius: 30px;
+  border-radius: 0;
 }
 
 .app-folder:hover {
@@ -2291,7 +2291,7 @@ StScrollBar StButton#hhandle:active {
 .app-grid-running-dot {
   width: 6px;
   height: 3px;
-  border-radius: 2px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.3);
   margin-bottom: 0;
 }
@@ -2308,7 +2308,7 @@ StWidget.focused .app-grid-running-dot {
 .app-folder-dialog {
   width: 720px;
   height: 720px;
-  border-radius: 54px;
+  border-radius: 0;
   padding: 12px;
   background-color: #1e2320;
   border: 1px solid black;
@@ -2340,7 +2340,7 @@ StWidget.focused .app-grid-running-dot {
   padding: 0;
   width: 36px;
   height: 36px;
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 .app-folder-dialog .icon-button > StIcon, .app-folder-dialog .background-app-item .close-button > StIcon, .background-app-item .app-folder-dialog .close-button > StIcon, .app-folder-dialog .message-notification-group .message-collapse-button > StIcon, .message-notification-group .app-folder-dialog .message-collapse-button > StIcon, .app-folder-dialog .message .message-header .message-expand-button > StIcon, .message .message-header .app-folder-dialog .message-expand-button > StIcon,
@@ -2380,7 +2380,7 @@ StWidget.focused .app-grid-running-dot {
   box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
   background-color: #1e2320;
   color: #d3cdc3;
-  border-radius: 9999px;
+  border-radius: 0;
   icon-size: 48px;
 }
 
@@ -2392,14 +2392,14 @@ StWidget.focused .app-grid-running-dot {
   background-gradient-start: rgba(255, 255, 255, 0.05);
   background-gradient-end: transparent;
   background-gradient-direction: horizontal;
-  border-radius: 27px 0px 0px 27px;
+  border-radius: 0;
 }
 
 .page-navigation-hint.previous:ltr, .page-navigation-hint.next:rtl {
   background-gradient-start: transparent;
   background-gradient-end: rgba(255, 255, 255, 0.05);
   background-gradient-direction: horizontal;
-  border-radius: 0px 27px 27px 0px;
+  border-radius: 0;
 }
 
 .page-navigation-arrow {
@@ -2407,7 +2407,7 @@ StWidget.focused .app-grid-running-dot {
   padding: 18px;
   width: 24px;
   height: 24px;
-  border-radius: 9999px;
+  border-radius: 0;
   transition-duration: 100ms;
   color: rgba(211, 205, 195, 0.7);
   background-color: transparent;
@@ -2438,7 +2438,7 @@ StWidget.focused .app-grid-running-dot {
 .events-button {
   color: rgba(211, 205, 195, 0.7);
   background-color: rgba(211, 205, 195, 0.04);
-  border-radius: 12px;
+  border-radius: 0;
   border: none;
   box-shadow: none;
   text-shadow: none;
@@ -2512,7 +2512,7 @@ StWidget.focused .app-grid-running-dot {
   margin: 0;
   text-shadow: none;
   color: rgba(211, 205, 195, 0.7);
-  border-radius: 12px;
+  border-radius: 0;
   margin: 4px;
 }
 
@@ -2550,7 +2550,7 @@ StWidget.focused .app-grid-running-dot {
   padding: 6px !important;
   margin: 4px !important;
   text-shadow: none;
-  border-radius: 18px;
+  border-radius: 0;
   color: rgba(211, 205, 195, 0.7);
 }
 
@@ -2578,7 +2578,7 @@ StWidget.focused .app-grid-running-dot {
   width: 32px !important;
   height: 32px !important;
   margin: 2px !important;
-  border-radius: 9999px;
+  border-radius: 0;
   background-color: transparent;
   color: #d3cdc3;
   box-shadow: none !important;
@@ -2601,7 +2601,7 @@ StWidget.focused .app-grid-running-dot {
   height: 34px !important;
   padding: 0 !important;
   margin: 2px !important;
-  border-radius: 9999px;
+  border-radius: 0;
   color: rgba(211, 205, 195, 0.7) !important;
   border: none;
   font-feature-settings: 'tnum';
@@ -2693,7 +2693,7 @@ StWidget.focused .app-grid-running-dot {
   text-align: center;
   margin: 4px;
   padding: 3px 6px;
-  border-radius: 12px;
+  border-radius: 0;
   background-color: transparent;
   color: #d3cdc3;
 }
@@ -2703,7 +2703,7 @@ StWidget.focused .app-grid-running-dot {
   height: 20px;
   margin: 6px 2px !important;
   padding: 0;
-  border-radius: 12px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.04);
   color: rgba(211, 205, 195, 0.5);
   font-weight: bold;
@@ -2831,7 +2831,7 @@ StWidget.focused .app-grid-running-dot {
   width: 24px;
   height: 24px;
   padding: 3px;
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 .check-box StIcon {
@@ -2872,7 +2872,7 @@ StWidget.focused .app-grid-running-dot {
   border: none;
   /* remove black border on ubuntu */
   padding: 4px 3px;
-  border-radius: 23px;
+  border-radius: 0;
 }
 
 #dash .dash-item-container .placeholder {
@@ -2901,7 +2901,7 @@ StWidget.focused .app-grid-running-dot {
 #dash .dash-item-container .show-apps .overview-icon,
 #dash .dash-item-container .overview-tile .overview-icon,
 #dash .dash-item-container .grid-search-result .overview-icon {
-  border-radius: 16px;
+  border-radius: 0;
   padding: 4px;
   spacing: 4px;
   text-align: center;
@@ -2941,7 +2941,7 @@ StWidget.focused .app-grid-running-dot {
   offset-y: 8px;
   width: 6px;
   height: 6px;
-  border-radius: 9999px;
+  border-radius: 0;
   background-color: #d3cdc3;
 }
 
@@ -2960,7 +2960,7 @@ StWidget.focused .app-grid-running-dot {
 .dash-label {
   background-color: #0d0e11;
   color: #7a8478;
-  border-radius: 12px;
+  border-radius: 0;
   padding: 6px 12px;
   box-shadow: inset 0 0 0 1px rgba(211, 205, 195, 0.12);
   border: none;
@@ -2972,7 +2972,7 @@ StWidget.focused .app-grid-running-dot {
 /* Modal Dialogs */
 .modal-dialog, .candidate-popup-content {
   background-color: #1e2320;
-  border-radius: 18px;
+  border-radius: 0;
   border: none;
   box-shadow: inset 0 0.5px rgba(211, 205, 195, 0.1);
   border: 1px solid rgba(30, 35, 32, 0.75);
@@ -3014,7 +3014,7 @@ StWidget.focused .app-grid-running-dot {
   padding: 6px !important;
   margin: 0 !important;
   border: none !important;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .modal-dialog-button:first-child, .modal-dialog-linked-button:first-child {
@@ -3057,7 +3057,7 @@ StWidget.focused .app-grid-running-dot {
   color: #dfa000;
   background-color: rgba(223, 160, 0, 0.1);
   padding: 9px;
-  border-radius: 12px;
+  border-radius: 0;
   margin: 4px 0;
 }
 
@@ -3175,7 +3175,7 @@ StWidget.focused .app-grid-running-dot {
 
 .audio-device-selection-dialog .audio-selection-box .audio-selection-device {
   border: 1px solid rgba(211, 205, 195, 0.12);
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .audio-device-selection-dialog .audio-selection-box .audio-selection-device:hover, .audio-device-selection-dialog .audio-selection-box .audio-selection-device:focus {
@@ -3211,7 +3211,7 @@ StWidget.focused .app-grid-running-dot {
 /* Modal Dialogs */
 .modal-dialog, .candidate-popup-content {
   background-color: #1e2320;
-  border-radius: 18px;
+  border-radius: 0;
   border: none;
   box-shadow: inset 0 0.5px rgba(211, 205, 195, 0.1);
   border: 1px solid rgba(30, 35, 32, 0.75);
@@ -3253,7 +3253,7 @@ StWidget.focused .app-grid-running-dot {
   padding: 6px !important;
   margin: 0 !important;
   border: none !important;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .modal-dialog-button:first-child, .modal-dialog-linked-button:first-child {
@@ -3296,7 +3296,7 @@ StWidget.focused .app-grid-running-dot {
   color: #dfa000;
   background-color: rgba(223, 160, 0, 0.1);
   padding: 9px;
-  border-radius: 12px;
+  border-radius: 0;
   margin: 4px 0;
 }
 
@@ -3414,7 +3414,7 @@ StWidget.focused .app-grid-running-dot {
 
 .audio-device-selection-dialog .audio-selection-box .audio-selection-device {
   border: 1px solid rgba(211, 205, 195, 0.12);
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .audio-device-selection-dialog .audio-selection-box .audio-selection-device:hover, .audio-device-selection-dialog .audio-selection-box .audio-selection-device:focus {
@@ -3508,7 +3508,7 @@ StWidget.focused .app-grid-running-dot {
 .message-list-controls .dnd-button {
   border-width: 2px;
   border-color: transparent;
-  border-radius: 32px;
+  border-radius: 0;
   border-style: solid;
 }
 
@@ -3519,31 +3519,31 @@ StWidget.focused .app-grid-running-dot {
 .message {
   padding: 0;
   margin: 3px;
-  border-radius: 20px;
+  border-radius: 0;
 }
 
 .popup-menu .message {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .popup-menu .message .notification-button:first-child:ltr {
-  border-radius: 0 0 0 12px;
+  border-radius: 0;
 }
 
 .popup-menu .message .notification-button:last-child:ltr {
-  border-radius: 0 0 12px;
+  border-radius: 0;
 }
 
 .popup-menu .message .notification-button:first-child:rtl {
-  border-radius: 0 0 12px;
+  border-radius: 0;
 }
 
 .popup-menu .message .notification-button:last-child:rtl {
-  border-radius: 0 0 0 12px;
+  border-radius: 0;
 }
 
 .popup-menu .message .notification-button:first-child:last-child {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 .message .message-header {
@@ -3648,7 +3648,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .message .message-box .message-icon.message-themed-icon {
-  border-radius: 9999px;
+  border-radius: 0;
   icon-size: 16px;
   min-width: 48px;
   min-height: 48px;
@@ -3675,7 +3675,7 @@ StWidget.focused .app-grid-running-dot {
 .message-media-control {
   margin: 4px 6px;
   padding: 12px;
-  border-radius: 9999px;
+  border-radius: 0;
   border: none;
   color: rgba(211, 205, 195, 0.7);
 }
@@ -3701,7 +3701,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .media-message .message-icon {
-  border-radius: 6px !important;
+  border-radius: 0;
 }
 
 .media-message .message-icon.message-themed-icon {
@@ -3766,7 +3766,7 @@ StWidget.focused .app-grid-running-dot {
 .message-list-controls .dnd-button {
   border-width: 2px;
   border-color: transparent;
-  border-radius: 32px;
+  border-radius: 0;
   border-style: solid;
 }
 
@@ -3804,11 +3804,11 @@ StWidget.focused .app-grid-running-dot {
 .message {
   padding: 0;
   margin: 3px;
-  border-radius: 20px;
+  border-radius: 0;
 }
 
 .popup-menu .message {
-  border-radius: 12px;
+  border-radius: 0;
   color: rgba(211, 205, 195, 0.5);
   background-color: #3c464f;
   border: 1px solid rgba(30, 35, 32, 0.75);
@@ -3954,7 +3954,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .message .message-box .message-icon.message-themed-icon {
-  border-radius: 9999px;
+  border-radius: 0;
   icon-size: 16px;
   min-width: 48px;
   min-height: 48px;
@@ -3981,7 +3981,7 @@ StWidget.focused .app-grid-running-dot {
 .message-media-control {
   margin: 4px 6px;
   padding: 12px;
-  border-radius: 9999px;
+  border-radius: 0;
   border: none;
   color: rgba(211, 205, 195, 0.7);
 }
@@ -4007,7 +4007,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .media-message .message-icon {
-  border-radius: 6px !important;
+  border-radius: 0;
 }
 
 .media-message .message-icon.message-themed-icon {
@@ -4072,7 +4072,7 @@ StWidget.focused .app-grid-running-dot {
 .message-list-controls .dnd-button {
   border-width: 2px;
   border-color: transparent;
-  border-radius: 32px;
+  border-radius: 0;
   border-style: solid;
 }
 
@@ -4110,11 +4110,11 @@ StWidget.focused .app-grid-running-dot {
 .message {
   padding: 0;
   margin: 3px;
-  border-radius: 20px;
+  border-radius: 0;
 }
 
 .popup-menu .message {
-  border-radius: 12px;
+  border-radius: 0;
   color: rgba(211, 205, 195, 0.5);
   background-color: #3c464f;
   border: 1px solid rgba(30, 35, 32, 0.75);
@@ -4260,7 +4260,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .message .message-box .message-icon.message-themed-icon {
-  border-radius: 9999px;
+  border-radius: 0;
   icon-size: 16px;
   min-width: 48px;
   min-height: 48px;
@@ -4287,7 +4287,7 @@ StWidget.focused .app-grid-running-dot {
 .message-media-control {
   margin: 4px 6px;
   padding: 12px;
-  border-radius: 9999px;
+  border-radius: 0;
   border: none;
   color: rgba(211, 205, 195, 0.7);
 }
@@ -4313,7 +4313,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .media-message .message-icon {
-  border-radius: 6px !important;
+  border-radius: 0;
 }
 
 .media-message .message-icon.message-themed-icon {
@@ -4334,13 +4334,13 @@ StWidget.focused .app-grid-running-dot {
   min-height: 64px;
   width: 34em;
   margin: 20px;
-  border-radius: 12px;
+  border-radius: 0;
   color: rgba(211, 205, 195, 0.7);
   background-color: #1e2320;
   border: none;
   text-shadow: none;
   box-shadow: 0 3px 5px rgba(0, 0, 0, 0.25);
-  border-radius: 18px;
+  border-radius: 0;
 }
 
 .notification-banner:hover, .notification-banner:active {
@@ -4390,25 +4390,25 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .notification-button:first-child:ltr {
-  border-radius: 0 0 0 18px;
+  border-radius: 0;
 }
 
 .notification-button:last-child:ltr {
-  border-radius: 0 0 18px;
+  border-radius: 0;
   margin-right: 0 !important;
 }
 
 .notification-button:first-child:rtl {
-  border-radius: 0 0 18px;
+  border-radius: 0;
 }
 
 .notification-button:last-child:rtl {
-  border-radius: 0 0 0 18px;
+  border-radius: 0;
   margin-left: 0 !important;
 }
 
 .notification-button:first-child:last-child {
-  border-radius: 0 0 18px 18px;
+  border-radius: 0;
   margin-left: 0 !important;
   margin-right: 0 !important;
 }
@@ -4422,7 +4422,7 @@ StWidget.focused .app-grid-running-dot {
   color: rgba(211, 205, 195, 0.7);
   background-color: #1e2326;
   text-shadow: none;
-  border-radius: 18px;
+  border-radius: 0;
   border: none;
   border: 1px solid rgba(30, 35, 32, 0.75);
   box-shadow: inset 0 0 0 1px rgba(211, 205, 195, 0.1);
@@ -4447,7 +4447,7 @@ StWidget.focused .app-grid-running-dot {
   color: rgba(211, 205, 195, 0.7);
   font-weight: 500;
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .notification-button:focus {
@@ -4476,7 +4476,7 @@ StWidget.focused .app-grid-running-dot {
   color: rgba(211, 205, 195, 0.7);
   background-color: #1e2326;
   text-shadow: none;
-  border-radius: 18px;
+  border-radius: 0;
   border: none;
   border: 1px solid rgba(30, 35, 32, 0.75);
   box-shadow: inset 0 0 0 1px rgba(211, 205, 195, 0.1);
@@ -4501,7 +4501,7 @@ StWidget.focused .app-grid-running-dot {
   color: rgba(211, 205, 195, 0.7);
   font-weight: 500;
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .notification-button:focus {
@@ -4598,7 +4598,7 @@ StWidget.focused .app-grid-running-dot {
 /* Quick Settings */
 .quick-settings {
   padding: 18px !important;
-  border-radius: 24px !important;
+  border-radius: 0;
   margin-top: 6px !important;
 }
 
@@ -4623,7 +4623,7 @@ StWidget.focused .app-grid-running-dot {
 
 .quick-toggle,
 .quick-menu-toggle {
-  border-radius: 12px;
+  border-radius: 0;
   min-width: 12em;
   max-width: 12em;
   min-height: 44px;
@@ -4699,7 +4699,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .quick-menu-toggle .quick-toggle:ltr {
-  border-radius: 12px 0 0 12px;
+  border-radius: 0;
 }
 
 .quick-menu-toggle .quick-toggle:ltr > StBoxLayout {
@@ -4707,7 +4707,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .quick-menu-toggle .quick-toggle:rtl {
-  border-radius: 0 12px 12px 0;
+  border-radius: 0;
 }
 
 .quick-menu-toggle .quick-toggle:rtr > StBoxLayout {
@@ -4715,11 +4715,11 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .quick-menu-toggle .quick-toggle:ltr:last-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .quick-menu-toggle .quick-toggle:rtl:last-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .quick-menu-toggle .quick-toggle-arrow {
@@ -4754,11 +4754,11 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .quick-menu-toggle .quick-toggle-arrow:ltr {
-  border-radius: 0 12px 12px 0;
+  border-radius: 0;
 }
 
 .quick-menu-toggle .quick-toggle-arrow:rtl {
-  border-radius: 12px 0 0 12px;
+  border-radius: 0;
 }
 
 .quick-slider > StBoxLayout {
@@ -4768,7 +4768,7 @@ StWidget.focused .app-grid-running-dot {
 .quick-slider .slider-bin {
   min-height: 16px;
   padding: 6px;
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 .quick-slider .slider-bin:focus {
@@ -4786,7 +4786,7 @@ StWidget.focused .app-grid-running-dot {
 .message .message-header .quick-slider .message-close-button, .quick-slider .message-notification-group .message-collapse-button, .message-notification-group .quick-slider .message-collapse-button {
   background-color: rgba(211, 205, 195, 0.08) !important;
   color: #8da383 !important;
-  border-radius: 12px;
+  border-radius: 0;
   padding: 9px;
 }
 
@@ -4805,13 +4805,13 @@ StWidget.focused .app-grid-running-dot {
 .quick-toggle-menu {
   background-color: #1e2320 !important;
   color: #d3cdc3 !important;
-  border-radius: 24px !important;
+  border-radius: 0;
   padding: 12px;
   margin: 12px 18px 0;
 }
 
 .quick-toggle-menu .popup-menu-item {
-  border-radius: 12px !important;
+  border-radius: 0;
 }
 
 .quick-toggle-menu .popup-menu-item:focus, .quick-toggle-menu .popup-menu-item:hover, .quick-toggle-menu .popup-menu-item.selected {
@@ -4836,7 +4836,7 @@ StWidget.focused .app-grid-running-dot {
 
 .quick-toggle-menu .header .icon {
   icon-size: 24px;
-  border-radius: 12px;
+  border-radius: 0;
   padding: 9px;
   background-color: rgba(211, 205, 195, 0.12) !important;
 }
@@ -4855,7 +4855,7 @@ StWidget.focused .app-grid-running-dot {
 .message .message-header .quick-settings-system-item .message-close-button, .quick-settings-system-item .message-notification-group .message-collapse-button, .message-notification-group .quick-settings-system-item .message-collapse-button {
   background-color: rgba(211, 205, 195, 0.08);
   color: #8da383 !important;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .quick-settings-system-item .icon-button > StIcon, .quick-settings-system-item .background-app-item .close-button > StIcon, .background-app-item .quick-settings-system-item .close-button > StIcon, .quick-settings-system-item .message .message-header .message-expand-button > StIcon, .message .message-header .quick-settings-system-item .message-expand-button > StIcon,
@@ -4920,7 +4920,7 @@ StWidget.focused .app-grid-running-dot {
 /* Quick Settings */
 .quick-settings {
   padding: 18px !important;
-  border-radius: 24px !important;
+  border-radius: 0;
   margin-top: 6px !important;
 }
 
@@ -4945,7 +4945,7 @@ StWidget.focused .app-grid-running-dot {
 
 .quick-toggle,
 .quick-toggle-has-menu {
-  border-radius: 12px;
+  border-radius: 0;
   min-width: 12em;
   max-width: 12em;
   min-height: 44px;
@@ -5023,7 +5023,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .quick-toggle-has-menu .quick-toggle:ltr {
-  border-radius: 12px 0 0 12px;
+  border-radius: 0;
 }
 
 .quick-toggle-has-menu .quick-toggle:ltr {
@@ -5031,7 +5031,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .quick-toggle-has-menu .quick-toggle:rtl {
-  border-radius: 0 12px 12px 0;
+  border-radius: 0;
 }
 
 .quick-toggle-has-menu .quick-toggle:rtr {
@@ -5039,11 +5039,11 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .quick-toggle-has-menu .quick-toggle:ltr:last-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .quick-toggle-has-menu .quick-toggle:rtl:last-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .quick-toggle-has-menu .quick-toggle-menu-button {
@@ -5053,11 +5053,11 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .quick-toggle-has-menu .quick-toggle-menu-button:ltr {
-  border-radius: 0 12px 12px 0;
+  border-radius: 0;
 }
 
 .quick-toggle-has-menu .quick-toggle-menu-button:rtl {
-  border-radius: 12px 0 0 12px;
+  border-radius: 0;
 }
 
 .quick-toggle-has-menu .quick-toggle-separator {
@@ -5100,7 +5100,7 @@ StWidget.focused .app-grid-running-dot {
 .quick-slider .slider-bin {
   min-height: 16px;
   padding: 6px;
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 .quick-slider .slider-bin:focus {
@@ -5118,7 +5118,7 @@ StWidget.focused .app-grid-running-dot {
 .message .message-header .quick-slider .message-close-button, .quick-slider .message-notification-group .message-collapse-button, .message-notification-group .quick-slider .message-collapse-button, .quick-slider .background-app-item .close-button, .background-app-item .quick-slider .close-button {
   background-color: rgba(211, 205, 195, 0.08) !important;
   color: #8da383 !important;
-  border-radius: 12px;
+  border-radius: 0;
   padding: 9px;
 }
 
@@ -5137,13 +5137,13 @@ StWidget.focused .app-grid-running-dot {
 .quick-toggle-menu {
   background-color: #1e2320 !important;
   color: #d3cdc3 !important;
-  border-radius: 24px !important;
+  border-radius: 0;
   padding: 12px;
   margin: 12px 18px 0;
 }
 
 .quick-toggle-menu .popup-menu-item {
-  border-radius: 12px !important;
+  border-radius: 0;
 }
 
 .quick-toggle-menu .popup-menu-item:focus, .quick-toggle-menu .popup-menu-item:hover, .quick-toggle-menu .popup-menu-item.selected {
@@ -5168,7 +5168,7 @@ StWidget.focused .app-grid-running-dot {
 
 .quick-toggle-menu .header .icon {
   icon-size: 24px;
-  border-radius: 12px;
+  border-radius: 0;
   padding: 9px;
   background-color: rgba(211, 205, 195, 0.12) !important;
 }
@@ -5187,7 +5187,7 @@ StWidget.focused .app-grid-running-dot {
 .message .message-header .quick-settings-system-item .message-close-button, .quick-settings-system-item .message-notification-group .message-collapse-button, .message-notification-group .quick-settings-system-item .message-collapse-button, .quick-settings-system-item .background-app-item .close-button, .background-app-item .quick-settings-system-item .close-button {
   background-color: rgba(211, 205, 195, 0.08);
   color: #8da383 !important;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .quick-settings-system-item .icon-button > StIcon, .quick-settings-system-item .message .message-header .message-expand-button > StIcon, .message .message-header .quick-settings-system-item .message-expand-button > StIcon,
@@ -5256,7 +5256,7 @@ StWidget.focused .app-grid-running-dot {
 
 /* Search */
 .list-search-result, .search-provider-icon {
-  border-radius: 12px;
+  border-radius: 0;
   padding: 6px;
   transition-duration: 100ms;
   text-align: center;
@@ -5290,7 +5290,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .search-section-content {
-  border-radius: 27px;
+  border-radius: 0;
   padding: 12px;
   margin: 0 12px;
   border: none;
@@ -5352,7 +5352,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .screenshot-ui-panel {
-  border-radius: 39px;
+  border-radius: 0;
   padding: 18px;
   padding-bottom: 12px;
   margin-bottom: 4em;
@@ -5376,13 +5376,13 @@ StWidget.focused .app-grid-running-dot {
 .screenshot-ui-type-button {
   min-width: 48px;
   padding: 12px 18px !important;
-  border-radius: 21px;
+  border-radius: 0;
 }
 
 .screenshot-ui-capture-button {
   width: 36px;
   height: 36px;
-  border-radius: 9999px;
+  border-radius: 0;
   border: 4px #d3cdc3;
   padding: 4px;
 }
@@ -5390,7 +5390,7 @@ StWidget.focused .app-grid-running-dot {
 .screenshot-ui-capture-button .screenshot-ui-capture-button-circle {
   background-color: #d3cdc3;
   transition-duration: 200ms;
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 .screenshot-ui-capture-button .screenshot-ui-capture-button-circle:hover, .screenshot-ui-capture-button .screenshot-ui-capture-button-circle:focus {
@@ -5419,7 +5419,7 @@ StWidget.focused .app-grid-running-dot {
 
 .screenshot-ui-shot-cast-container {
   background-color: #3e4951;
-  border-radius: 18px;
+  border-radius: 0;
   padding: 3px;
   spacing: 3px;
 }
@@ -5435,7 +5435,7 @@ StWidget.focused .app-grid-running-dot {
 .screenshot-ui-shot-cast-button {
   padding: 6px 12px;
   background-color: transparent;
-  border-radius: 15px;
+  border-radius: 0;
 }
 
 .screenshot-ui-shot-cast-button:hover, .screenshot-ui-shot-cast-button:focus {
@@ -5460,7 +5460,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .screenshot-ui-show-pointer-button {
-  border-radius: 9999px;
+  border-radius: 0;
   padding: 12px !important;
 }
 
@@ -5481,7 +5481,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .screenshot-ui-area-selector-handle {
-  border-radius: 9999px;
+  border-radius: 0;
   background-color: #8da383;
   box-shadow: 0 1px 3px 2px rgba(0, 0, 0, 0.2);
   width: 24px;
@@ -5502,14 +5502,14 @@ StWidget.focused .app-grid-running-dot {
 
 .screenshot-ui-window-selector-window-border {
   transition-duration: 200ms;
-  border-radius: 18px;
+  border-radius: 0;
   border: 6px transparent;
 }
 
 .screenshot-ui-window-selector-check {
   transition-duration: 200ms;
   color: transparent;
-  border-radius: 9999px;
+  border-radius: 0;
   border-width: 12px;
   icon-size: 24px;
 }
@@ -5549,7 +5549,7 @@ StWidget.focused .app-grid-running-dot {
 .screenshot-ui-tooltip {
   color: #d3cdc3;
   background-color: #1e2320;
-  border-radius: 9999px;
+  border-radius: 0;
   padding: 6px 12px;
   text-align: center;
   -y-offset: 24px;
@@ -5594,14 +5594,14 @@ StWidget.focused .app-grid-running-dot {
 .window-caption {
   color: #d3cdc3;
   background-color: #1e2320;
-  border-radius: 9999px;
+  border-radius: 0;
   padding: 6px 12px;
 }
 
 .window-close, .screenshot-ui-close-button {
   background-color: #1e2320;
   color: #d3cdc3;
-  border-radius: 9999px;
+  border-radius: 0;
   padding: 3px;
   height: 30px;
   width: 30px;
@@ -5620,7 +5620,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .workspace-background {
-  border-radius: 30px;
+  border-radius: 0;
   background-color: #1e2320;
   box-shadow: 0 4px 16px 4px rgba(0, 0, 0, 0.3);
 }
@@ -5636,7 +5636,7 @@ StWidget.focused .app-grid-running-dot {
   color: rgba(211, 205, 195, 0.7);
   background-color: rgba(211, 205, 195, 0.12);
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .workspace-thumbnails .placeholder {
@@ -5648,7 +5648,7 @@ StWidget.focused .app-grid-running-dot {
 
 .workspace-thumbnail-indicator {
   border: 3px solid #8da383;
-  border-radius: 3px;
+  border-radius: 0;
   padding: 0px;
 }
 
@@ -5676,7 +5676,7 @@ StWidget.focused .app-grid-running-dot {
   color: rgba(30, 35, 32, 0.87);
   background-color: #8da383;
   box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.25);
-  border-radius: 9999px;
+  border-radius: 0;
   margin: 2px;
   padding: 0.25em 0.6em;
   font-weight: bold;
@@ -5823,7 +5823,7 @@ StWidget.focused .app-grid-running-dot {
 #dashtodockContainer.extended .app-well-app .overview-icon,
 #dashtodockContainer.extended .show-apps .overview-icon, #dashtodockContainer.extended:overview .app-well-app .overview-icon,
 #dashtodockContainer.extended:overview .show-apps .overview-icon {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 #dashtodockContainer .metro .overview-icon {
@@ -5882,7 +5882,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .cosmic-dock #dock {
-  border-radius: 16px !important;
+  border-radius: 0;
   border: none !important;
   margin: 6px !important;
   background-color: rgba(41, 49, 54, 0.65) !important;
@@ -5897,7 +5897,7 @@ StWidget.focused .app-grid-running-dot {
 }
 
 .cosmic-application-dialog {
-  border-radius: 18px;
+  border-radius: 0;
   box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
   background-color: #1e2320;
   color: #d3cdc3;
@@ -5913,7 +5913,7 @@ StWidget.focused .app-grid-running-dot {
 
 .cosmic-folder-edit-button {
   box-shadow: none;
-  border-radius: 12px;
+  border-radius: 0;
   border-width: 0;
   color: #d3cdc3;
   background: rgba(211, 205, 195, 0.04);
@@ -5938,7 +5938,7 @@ StWidget.focused .app-grid-running-dot {
 .pop-shell-active-hint {
   border-style: solid;
   border-color: #dfa000;
-  border-radius: 12px;
+  border-radius: 0;
   box-shadow: none;
 }
 
@@ -5948,7 +5948,7 @@ StWidget.focused .app-grid-running-dot {
 
 .pop-shell-search-element:select {
   background: rgba(211, 205, 195, 0.12);
-  border-radius: 12px;
+  border-radius: 0;
   color: #d3cdc3;
 }
 
@@ -6064,7 +6064,7 @@ StWidget.focused .app-grid-running-dot {
 .overview-components-transparent .search-section-content,
 .overview-components-light .search-section-content,
 .overview-components-dark .search-section-content {
-  border-radius: 16px;
+  border-radius: 0;
 }
 
 .overview-components-transparent .search-section-separator,

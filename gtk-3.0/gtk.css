@@ -65,17 +65,17 @@ treeview.view:selected {
 }
 
 .linked:not(.vertical) > button:first-child, .linked:not(.vertical) > spinbutton.vertical:first-child, .linked:not(.vertical) > spinbutton:first-child:not(.vertical), .linked:not(.vertical) > entry:first-child {
-  border-top-left-radius: 12px;
-  border-bottom-left-radius: 12px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
 }
 
 .linked:not(.vertical) > button:last-child, .linked:not(.vertical) > spinbutton.vertical:last-child, .linked:not(.vertical) > spinbutton:last-child:not(.vertical), .linked:not(.vertical) > entry:last-child {
-  border-top-right-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 .linked:not(.vertical) > button:only-child, .linked:not(.vertical) > spinbutton.vertical:only-child, .linked:not(.vertical) > spinbutton:only-child:not(.vertical), .linked:not(.vertical) > entry:only-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .linked.vertical > button, .linked.vertical > spinbutton.vertical, .linked.vertical > spinbutton:not(.vertical), .linked.vertical > entry {
@@ -83,17 +83,17 @@ treeview.view:selected {
 }
 
 .linked.vertical > button:first-child, .linked.vertical > spinbutton.vertical:first-child, .linked.vertical > spinbutton:first-child:not(.vertical), .linked.vertical > entry:first-child {
-  border-top-left-radius: 12px;
-  border-top-right-radius: 12px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
 }
 
 .linked.vertical > button:last-child, .linked.vertical > spinbutton.vertical:last-child, .linked.vertical > spinbutton:last-child:not(.vertical), .linked.vertical > entry:last-child {
-  border-bottom-left-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 .linked.vertical > button:only-child, .linked.vertical > spinbutton.vertical:only-child, .linked.vertical > spinbutton:only-child:not(.vertical), .linked.vertical > entry:only-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 /***************
@@ -105,7 +105,7 @@ treeview.view:selected {
 }
 
 .background.csd {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 .background.maximized, .background.solid-csd {
@@ -159,7 +159,7 @@ treeview.view:selected {
 }
 
 window.background.csd > stack.view {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 textview text {
@@ -172,7 +172,7 @@ textview border {
 }
 
 iconview:hover, iconview:selected {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 flowbox rubberband,
@@ -188,7 +188,7 @@ treeview.view rubberband {
 
 flowbox flowboxchild {
   padding: 3px;
-  border-radius: 12px;
+  border-radius: 0;
   color: #d3cdc3;
 }
 
@@ -220,7 +220,7 @@ headerbar label:disabled, tab label:disabled, button label:disabled {
 }
 
 label.osd {
-  border-radius: 12px;
+  border-radius: 0;
   background-color: rgba(44, 52, 58, 0.9);
   color: #d3cdc3;
 }
@@ -321,7 +321,7 @@ spinbutton.vertical, spinbutton:not(.vertical),
 entry {
   min-height: 34px;
   padding: 0 8px;
-  border-radius: 12px;
+  border-radius: 0;
   caret-color: currentColor;
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1), box-shadow 300ms cubic-bezier(0, 0, 0.2, 1);
   box-shadow: inset 0 0 0 2px transparent;
@@ -470,7 +470,7 @@ treeview entry.flat, treeview entry.flat:focus, treeview entry, treeview entry:f
 
 .entry-tag, .photos-entry-tag, .documents-entry-tag {
   margin: 2px;
-  border-radius: 9999px;
+  border-radius: 0;
   box-shadow: none;
   background-color: rgba(211, 205, 195, 0.12);
   color: #d3cdc3;
@@ -612,7 +612,7 @@ window.background > box.vertical > toolbar.primary-toolbar > toolitem > .linked 
 window.csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.horizontal > button,
 window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > .linked > button,
 window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.horizontal > button, .nautilus-window headerbar revealer > button, button.titlebutton:not(.suggested-action):not(.destructive-action), filechooser #pathbarbox > stack > box > button, button.close, button.circular, .inline-toolbar button:not(.text-button) {
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 .raven .expander-button label, window.background > box.vertical > toolbar.primary-toolbar > toolitem > box.horizontal:not(.linked) > button.toggle label,
@@ -628,14 +628,14 @@ notebook > header tab button.close-button, spinbutton.vertical button, spinbutto
   min-height: 24px;
   min-width: 24px;
   padding: 0;
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 button {
   min-height: 24px;
   min-width: 16px;
   padding: 5px 9px;
-  border-radius: 12px;
+  border-radius: 0;
   font-weight: 500;
 }
 
@@ -739,7 +739,7 @@ button.image-button {
 button.text-button.image-button {
   min-width: 24px;
   padding: 5px;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 button.text-button.image-button label:first-child {
@@ -763,7 +763,7 @@ button.text-button.image-button image:not(:only-child) {
 }
 
 .linked:not(.vertical) > button.flat:not(:only-child), .linked.vertical > button.flat:not(:only-child) {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 button.osd {
@@ -1040,11 +1040,11 @@ treeview spinbutton:not(.vertical) entry {
  * dropdowns *
  *************/
 dropdown button.toggle, combobox button.toggle {
-  border-radius: 0 9px 9px 0;
+  border-radius: 0;
 }
 
 dropdown > button > box, combobox > button > box {
-  border-radius: 0 9px 9px 0;
+  border-radius: 0;
   border-spacing: 6px;
 }
 
@@ -1115,7 +1115,7 @@ toolbar {
 frame.documents-dropdown, .app-notification, toolbar.osd {
   transition: box-shadow 75ms cubic-bezier(0, 0, 0.2, 1);
   padding: 6px;
-  border-radius: 12px;
+  border-radius: 0;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.15), 0 4px 3px 0 rgba(0, 0, 0, 0.18), 0 1px 6px 0 rgba(0, 0, 0, 0.12), inset 0 1px rgba(211, 205, 195, 0.1);
   background-color: #1e2320;
 }
@@ -1213,7 +1213,7 @@ searchbar > revealer > box {
 }
 
 .nemo-window .primary-toolbar .linked:not(.vertical) > button:not(.text-button), headerbar .linked:not(.vertical) > button:not(.suggested-action):not(.destructive-action) {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .nemo-window .primary-toolbar button:focus:not(.text-button), headerbar button:focus:not(.suggested-action):not(.destructive-action), .nemo-window .primary-toolbar button:hover:not(.text-button), headerbar button:hover:not(.suggested-action):not(.destructive-action), .nemo-window .primary-toolbar button:active:not(.text-button), headerbar button:active:not(.suggested-action):not(.destructive-action), .nemo-window .primary-toolbar button:checked:not(.text-button), headerbar button:checked:not(.suggested-action):not(.destructive-action) {
@@ -1275,7 +1275,7 @@ searchbar > revealer > box {
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1);
   background-color: #1e2320;
   color: #d3cdc3;
-  border-radius: 12px 12px 0 0;
+  border-radius: 0;
   /* box-shadow: inset 0 1px highlight($titlebar); */
   /* @if $outline == 'false' { */
   /* 	box-shadow: inset 0 1px highlight($titlebar); */
@@ -1350,7 +1350,7 @@ searchbar > revealer > box {
 }
 
 .titlebar .linked:not(.vertical) > entry {
-  border-radius: 12px;
+  border-radius: 0;
   margin-left: 3px;
   margin-right: 3px;
 }
@@ -1436,7 +1436,7 @@ button:not(.suggested-action):not(.destructive-action).text-button {
 .titlebar.default-decoration {
   min-height: 24px;
   padding: 6px 12px;
-  border-radius: 12px 12px 0 0;
+  border-radius: 0;
   border: none;
   background-color: #1e2320;
   background-image: none;
@@ -1492,7 +1492,7 @@ headerbar stackswitcher {
 
 headerbar button,
 headerbar button.image-button {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 headerbar > box.left,
@@ -1523,13 +1523,13 @@ headerbar .entry-tag, headerbar .photos-entry-tag, headerbar .documents-entry-ta
 }
 
 headerbar.windowhandle viewswitcher {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 headerbar.windowhandle viewswitcher button:not(.titlebutton):not(.suggested-action):not(
 .destructive-action
 ) {
-  border-radius: 9px;
+  border-radius: 0;
   margin: 6px 3px;
   min-width: 120px;
   padding: 0;
@@ -1576,7 +1576,7 @@ headerbar.windowhandle viewswitchertitle > squeezer > viewswitcher > box.horizon
 .path-bar.linked:not(.vertical) > button {
   padding-left: 5px;
   padding-right: 5px;
-  border-radius: 6px;
+  border-radius: 0;
   margin-left: 1px;
   margin-right: 1px;
   background-color: alpha(currentColor, 0.08);
@@ -1589,14 +1589,14 @@ headerbar.windowhandle viewswitchertitle > squeezer > viewswitcher > box.horizon
 
 .caja-pathbar button:first-child,
 .path-bar.linked:not(.vertical) > button:first-child {
-  border-top-left-radius: 12px;
-  border-bottom-left-radius: 12px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
 }
 
 .caja-pathbar button:last-child,
 .path-bar.linked:not(.vertical) > button:last-child {
-  border-top-right-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 .caja-pathbar button:checked,
@@ -1701,7 +1701,7 @@ treeview.view.progressbar {
   box-shadow: none;
   background-color: #8da383;
   background-image: none;
-  border-radius: 9999px;
+  border-radius: 0;
   color: rgba(30, 35, 32, 0.87);
 }
 
@@ -1724,7 +1724,7 @@ treeview.view.trough {
   box-shadow: none;
   background-color: rgba(211, 205, 195, 0.12);
   background-image: none;
-  border-radius: 9999px;
+  border-radius: 0;
   padding: 0;
   margin: 0;
 }
@@ -1806,7 +1806,7 @@ menubar > menuitem,
   min-height: 20px;
   padding: 4px 8px;
   color: rgba(211, 205, 195, 0.7);
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 menubar > menuitem:hover,
@@ -1845,7 +1845,7 @@ menu {
   padding: 6px;
   background-color: #1e2326;
   background-clip: border-box;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .csd menu {
@@ -1861,7 +1861,7 @@ menu menuitem {
   color: #d3cdc3;
   font: initial;
   text-shadow: none;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 menu menuitem:hover {
@@ -1917,14 +1917,14 @@ menu > arrow {
 
 menu > arrow.top {
   margin-top: 0;
-  border-radius: 12px;
+  border-radius: 0;
   -gtk-icon-source: -gtk-icontheme("pan-up-symbolic");
 }
 
 menu > arrow.bottom {
   margin-top: 8px;
   margin-bottom: -12px;
-  border-radius: 12px;
+  border-radius: 0;
   -gtk-icon-source: -gtk-icontheme("pan-down-symbolic");
 }
 
@@ -1950,7 +1950,7 @@ popover.background {
   transition: box-shadow 75ms cubic-bezier(0, 0, 0.2, 1);
   padding: 0;
   background-color: #1e2326;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 popover.background, .csd popover.background {
@@ -1985,7 +1985,7 @@ popover.background > scrolledwindow > viewport.frame > list {
 }
 
 popover.background > scrolledwindow > viewport.frame > list > row {
-  border-radius: 12px;
+  border-radius: 0;
   padding: 6px;
 }
 
@@ -1997,30 +1997,30 @@ popover.background toolbar {
 popover.background button,
 popover.background entry,
 popover.background combobox {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 popover.background .linked > button:not(.radio) {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 popover.background .linked > button:not(.radio):first-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 popover.background .linked > button:not(.radio):last-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 popover.background .linked > button:not(.radio):only-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 popover.background.menu button,
 popover.background button.model {
   min-height: 32px;
   padding: 0 8px;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 popover.background separator {
@@ -2036,7 +2036,7 @@ modelbutton.flat,
 .menuitem.button.flat {
   min-height: 28px;
   padding: 0 8px;
-  border-radius: 12px;
+  border-radius: 0;
   color: #d3cdc3;
 }
 
@@ -2061,7 +2061,7 @@ tabbox > tab, notebook > header tab {
   background-clip: padding-box;
   color: rgba(211, 205, 195, 0.7);
   font-weight: 500;
-  border-radius: 9px;
+  border-radius: 0;
 }
 
 tabbox > tab:hover, notebook > header tab:hover {
@@ -2093,7 +2093,7 @@ frame > paned > notebook > header, notebook.frame > header {
 }
 
 notebook.frame {
-  border-radius: 15px;
+  border-radius: 0;
 }
 
 notebook.frame scrolledwindow.frame {
@@ -2102,11 +2102,11 @@ notebook.frame scrolledwindow.frame {
 
 notebook.frame frame > border {
   border: none;
-  border-radius: 9px;
+  border-radius: 0;
 }
 
 notebook.frame frame > list row.activatable {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 notebook > header {
@@ -2114,7 +2114,7 @@ notebook > header {
   background-color: rgba(211, 205, 195, 0.04);
   padding: 3px;
   margin: 3px;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 notebook > header.top > tabs > arrow {
@@ -2166,7 +2166,7 @@ notebook > header.left > tabs > arrow.up, notebook > header.right > tabs > arrow
 notebook > header > tabs > arrow {
   min-height: 16px;
   min-width: 16px;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 notebook > header tab > box {
@@ -2232,7 +2232,7 @@ notebook > header > button.image-button {
 
 notebook > stack:not(:only-child) {
   background-color: transparent;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 /**************
@@ -2279,7 +2279,7 @@ scrollbar slider {
   min-height: 6px;
   margin: 0;
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
   background-clip: padding-box;
   box-shadow: none;
   outline: none;
@@ -2314,7 +2314,7 @@ scrollbar.fine-tune.vertical slider {
 
 scrollbar.overlay-indicator trough {
   background-color: rgba(211, 205, 195, 0.12);
-  border-radius: 9999px;
+  border-radius: 0;
   margin: 6px;
 }
 
@@ -2356,7 +2356,7 @@ switch {
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1);
   margin: 6px 0;
   border: none;
-  border-radius: 9999px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.5);
   background-clip: padding-box;
   font-size: 0;
@@ -2376,7 +2376,7 @@ switch slider {
   min-width: 18px;
   min-height: 18px;
   margin: 3px;
-  border-radius: 9999px;
+  border-radius: 0;
   outline: none;
   box-shadow: 0 3px 2px -2px rgba(0, 0, 0, 0.05), 0 2px 3px -1px rgba(0, 0, 0, 0.06), 0 1px 4px 0 rgba(0, 0, 0, 0.05);
   background-color: #d3cdc3;
@@ -2434,7 +2434,7 @@ radio {
   min-width: 20px;
   margin: 3px;
   padding: 0;
-  border-radius: 9999px;
+  border-radius: 0;
   color: transparent;
   background-color: rgba(211, 205, 195, 0.12);
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1), box-shadow 150ms cubic-bezier(0, 0, 0.2, 1);
@@ -2617,7 +2617,7 @@ treeview.view check:indeterminate {
   min-width: 40px;
   margin: 0;
   padding: 0;
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 .view.content-view.check:not(list):not(:checked),
@@ -2707,7 +2707,7 @@ scale fill:disabled {
 
 scale slider {
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1);
-  border-radius: 9999px;
+  border-radius: 0;
   color: #8da383;
   background-color: #272e2a;
   box-shadow: inset 0 0 0 2px #8da383;
@@ -2790,7 +2790,7 @@ scale.horizontal.marks-before:not(.marks-after) slider {
   min-height: 32px;
   min-width: 32px;
   margin: -15px;
-  border-radius: 50%;
+  border-radius: 0;
   background-size: auto, 1000% 1000%;
   background-repeat: no-repeat;
   background-position: center center;
@@ -2837,7 +2837,7 @@ scale.horizontal.marks-after:not(.marks-before) slider {
   min-height: 32px;
   min-width: 32px;
   margin: -15px;
-  border-radius: 50%;
+  border-radius: 0;
   background-size: auto, 1000% 1000%;
   background-repeat: no-repeat;
   background-position: center center;
@@ -2884,7 +2884,7 @@ scale.vertical.marks-before:not(.marks-after) slider {
   min-height: 32px;
   min-width: 32px;
   margin: -15px;
-  border-radius: 50%;
+  border-radius: 0;
   background-size: auto, 1000% 1000%;
   background-repeat: no-repeat;
   background-position: center center;
@@ -2931,7 +2931,7 @@ scale.vertical.marks-after:not(.marks-before) slider {
   min-height: 32px;
   min-width: 32px;
   margin: -15px;
-  border-radius: 50%;
+  border-radius: 0;
   background-size: auto, 1000% 1000%;
   background-repeat: no-repeat;
   background-position: center center;
@@ -3024,12 +3024,12 @@ progressbar.vertical progress {
 }
 
 progressbar trough {
-  border-radius: 12px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.12);
 }
 
 progressbar progress {
-  border-radius: 12px;
+  border-radius: 0;
   background-color: #8da383;
 }
 
@@ -3079,7 +3079,7 @@ levelbar.vertical.discrete block:not(:last-child) {
 }
 
 levelbar trough {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 levelbar block.low {
@@ -3124,7 +3124,7 @@ frame > border, .frame {
 }
 
 .frame.view {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .frame.flat {
@@ -3141,15 +3141,15 @@ actionbar > revealer > box {
   border: none;
   color: #d3cdc3;
   background-color: #1e2320;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 actionbar > revealer > box button {
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 actionbar > revealer > box button.combo:only-child {
-  border-radius: 6px;
+  border-radius: 0;
   color: #d3cdc3;
   background-color: rgba(211, 205, 195, 0.04);
 }
@@ -3280,7 +3280,7 @@ box.horizontal > stack.background stack.background scrolledwindow > viewport lis
 box.horizontal > stack.background overlay scrolledwindow > viewport list, hdyleaflet frame:not(.view) list:not(.contacts-contact-list),
 leaflet frame:not(.view) list:not(.contacts-contact-list),
 box.horizontal > stack.background frame:not(.view) list:not(.contacts-contact-list), list.tweak-group list, list.content:not(.conversation-listbox) {
-  border-radius: 13px;
+  border-radius: 0;
   box-shadow: none;
   border: 1px solid rgba(211, 205, 195, 0.12);
   background-color: rgba(211, 205, 195, 0.04);
@@ -3360,8 +3360,8 @@ box.horizontal > stack.background stack.background scrolledwindow > viewport lis
 box.horizontal > stack.background overlay scrolledwindow > viewport list row:first-child, hdyleaflet frame:not(.view) list:not(.contacts-contact-list) row:first-child,
 leaflet frame:not(.view) list:not(.contacts-contact-list) row:first-child,
 box.horizontal > stack.background frame:not(.view) list:not(.contacts-contact-list) row:first-child, list.tweak-group list > row:first-child, list.content:not(.conversation-listbox) > row:first-child {
-  border-top-left-radius: 12px;
-  border-top-right-radius: 12px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
 }
 
 window.background.csd stack stack stack frame > list row:last-child, window.background.csd > stack > list row:last-child, preferencesgroup list row:last-child,
@@ -3378,8 +3378,8 @@ box.horizontal > stack.background stack.background scrolledwindow > viewport lis
 box.horizontal > stack.background overlay scrolledwindow > viewport list row:last-child, hdyleaflet frame:not(.view) list:not(.contacts-contact-list) row:last-child,
 leaflet frame:not(.view) list:not(.contacts-contact-list) row:last-child,
 box.horizontal > stack.background frame:not(.view) list:not(.contacts-contact-list) row:last-child, list.tweak-group list > row:last-child, list.content:not(.conversation-listbox) > row:last-child {
-  border-bottom-left-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 window.background.csd stack stack stack frame > list row:only-child, window.background.csd > stack > list row:only-child, preferencesgroup list row:only-child,
@@ -3396,7 +3396,7 @@ box.horizontal > stack.background stack.background scrolledwindow > viewport lis
 box.horizontal > stack.background overlay scrolledwindow > viewport list row:only-child, hdyleaflet frame:not(.view) list:not(.contacts-contact-list) row:only-child,
 leaflet frame:not(.view) list:not(.contacts-contact-list) row:only-child,
 box.horizontal > stack.background frame:not(.view) list:not(.contacts-contact-list) row:only-child, list.tweak-group list > row:only-child, list.content:not(.conversation-listbox) > row:only-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 window.background.csd stack stack stack frame > list row:focus, window.background.csd > stack > list row:focus, preferencesgroup list row:focus,
@@ -3431,7 +3431,7 @@ list.navigation-sidebar {
 }
 
 list.navigation-sidebar > row {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 paned scrolledwindow > viewport.frame > list {
@@ -3548,7 +3548,7 @@ calendar:disabled {
 }
 
 calendar:selected {
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 calendar.header {
@@ -3582,8 +3582,8 @@ messagedialog.background .titlebar, messagedialog.background .titlebar:backdrop 
 }
 
 messagedialog.background.csd {
-  border-bottom-left-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 messagedialog .titlebar, messagedialog.background.csd .titlebar {
@@ -3599,7 +3599,7 @@ messagedialog .dialog-action-box button, messagedialog .dialog-action-box button
 messagedialog .dialog-action-box .linked:not(.vertical) > button,
 messagedialog .dialog-action-box .linked:not(.vertical) > button:first-child,
 messagedialog .dialog-action-box .linked:not(.vertical) > button:last-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 messagedialog .dialog-action-box button:not(:last-child),
@@ -3619,7 +3619,7 @@ messagedialog .dialog-action-box .linked:not(.vertical) > button.destructive-act
 
 .csd filechooser {
   background-color: #1e2320;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 filechooser .dialog-action-box {
@@ -3632,7 +3632,7 @@ filechooser treeview.view header > button {
 
 filechooser #pathbarbox {
   background-color: #0d0e11;
-  border-radius: 12px 12px 0 0;
+  border-radius: 0;
   margin: 0 4px;
 }
 
@@ -3643,7 +3643,7 @@ filechooser stack.view {
 
 filechooser stack.view scrolledwindow {
   background-color: #0d0e11;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 filechooser stack.view scrolledwindow list {
@@ -3661,7 +3661,7 @@ filechooser stack.view frame > border {
 
 .csd filechooser placessidebar {
   background: none;
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 filechooser paned > separator {
@@ -3670,7 +3670,7 @@ filechooser paned > separator {
 
 filechooser paned box.vertical {
   background-color: #0d0e11;
-  border-radius: 12px;
+  border-radius: 0;
   margin: 0 6px 0 1px;
 }
 
@@ -3707,7 +3707,7 @@ stacksidebar.sidebar list {
 stacksidebar.sidebar row {
   min-height: 34px;
   padding: 0 3px;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 stacksidebar.sidebar row + row {
@@ -3753,7 +3753,7 @@ placessidebar.sidebar row {
   margin: 0;
   padding: 0;
   color: #d3cdc3;
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 placessidebar.sidebar row:hover, placessidebar.sidebar row:active {
@@ -3997,11 +3997,11 @@ tooltip {
 tooltip.background {
   background-color: rgba(44, 52, 58, 0.9);
   color: #d3cdc3;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 tooltip.background.csd {
-  border-radius: 12px;
+  border-radius: 0;
   box-shadow: 0 3px 2px -2px rgba(0, 0, 0, 0.05), 0 2px 3px -1px rgba(0, 0, 0, 0.06), 0 1px 4px 0 rgba(0, 0, 0, 0.05);
 }
 
@@ -4019,43 +4019,43 @@ tooltip > box {
  * Color Chooser *
  *****************/
 colorswatch.top {
-  border-top-left-radius: 12px;
-  border-top-right-radius: 12px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
 }
 
 colorswatch.top overlay {
-  border-top-left-radius: 12px;
-  border-top-right-radius: 12px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
 }
 
 colorswatch.bottom {
-  border-bottom-left-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 colorswatch.bottom overlay {
-  border-bottom-left-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 colorswatch.left, colorswatch:first-child:not(.top) {
-  border-top-left-radius: 12px;
-  border-bottom-left-radius: 12px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
 }
 
 colorswatch.left overlay, colorswatch:first-child:not(.top) overlay {
-  border-top-left-radius: 12px;
-  border-bottom-left-radius: 12px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
 }
 
 colorswatch.right, colorswatch:last-child:not(.bottom) {
-  border-top-right-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 colorswatch.right overlay, colorswatch:last-child:not(.bottom) overlay {
-  border-top-right-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 colorswatch.dark {
@@ -4075,11 +4075,11 @@ colorswatch overlay:hover {
 }
 
 colorswatch#add-color-button {
-  border-radius: 12px 0 0 12px;
+  border-radius: 0;
 }
 
 colorswatch#add-color-button:only-child {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 colorswatch#add-color-button overlay {
@@ -4104,11 +4104,11 @@ colorswatch:disabled overlay {
 }
 
 colorswatch#editor-color-sample {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 colorswatch#editor-color-sample overlay {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 colorswatch#editor-color-sample overlay:hover {
@@ -4117,7 +4117,7 @@ colorswatch#editor-color-sample overlay:hover {
 
 colorchooser .popover.osd {
   transition: box-shadow 75ms cubic-bezier(0, 0, 0.2, 1);
-  border-radius: 12px;
+  border-radius: 0;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.15), 0 4px 3px 0 rgba(0, 0, 0, 0.18), 0 1px 6px 0 rgba(0, 0, 0, 0.12), inset 0 1px rgba(211, 205, 195, 0.1);
   background-color: #1e2320;
 }
@@ -4138,8 +4138,8 @@ colorchooser .popover.osd:backdrop {
  **********************/
 decoration {
   transition: none;
-  /* border-radius: $window-radius; */
-  border-radius: 12px 12px 0 0;
+  /* border-radius: 0; */
+  border-radius: 0;
   box-shadow: 0 8px 6px -5px rgba(0, 0, 0, 0.2), 0 16px 15px 2px rgba(0, 0, 0, 0.14), 0 6px 18px 5px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(30, 35, 32, 0.75), 0 0 36px transparent;
   margin: 10px;
 }
@@ -4184,19 +4184,19 @@ decoration:backdrop {
 }
 
 .csd.popup decoration {
-  border-radius: 12px;
+  border-radius: 0;
   border: none;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.05), 0 4px 6px 0 rgba(0, 0, 0, 0.06), 0 1px 10px 0 rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(30, 35, 32, 0.75);
 }
 
 tooltip.csd decoration {
-  border-radius: 12px;
+  border-radius: 0;
   box-shadow: none;
   border: none;
 }
 
 messagedialog.background.csd decoration {
-  border-radius: 12px;
+  border-radius: 0;
   border: 1px solid rgba(211, 205, 195, 0.1);
   background-color: #1e2320;
   background-clip: border-box;
@@ -4348,7 +4348,7 @@ cursor-handle.insertion-cursor:dir(ltr), cursor-handle.insertion-cursor:dir(rtl)
   padding-left: 8px;
   padding-right: 8px;
   border: solid 1px rgba(211, 205, 195, 0.12);
-  border-radius: 13px;
+  border-radius: 0;
   box-shadow: inset 0 -2px rgba(211, 205, 195, 0.12);
   background-color: #1e2320;
   color: #d3cdc3;
@@ -4365,7 +4365,7 @@ cursor-handle.insertion-cursor:dir(ltr), cursor-handle.insertion-cursor:dir(rtl)
 stackswitcher {
   min-height: 0;
   padding: 3px;
-  border-radius: 12px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.04);
   border: none;
 }
@@ -4373,7 +4373,7 @@ stackswitcher {
 stackswitcher.linked:not(.vertical) > button:not(.suggested-action):not(.destructive-action) {
   margin: 0;
   background-color: transparent;
-  border-radius: 9px;
+  border-radius: 0;
   padding: 2px 9px;
 }
 
@@ -4457,7 +4457,7 @@ popover.emoji-picker .emoji {
 
 popover.emoji-picker .emoji widget {
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1);
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 popover.emoji-picker .emoji widget:hover {
@@ -4486,7 +4486,7 @@ popover.emoji-completion .emoji:hover {
  * Nautilus *
  ************/
 .nautilus-window.background.csd {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
   background-color: #272e2a;
 }
 
@@ -4509,12 +4509,12 @@ popover.emoji-completion .emoji:hover {
 
 .nautilus-window.background.csd:not(.unified) .nautilus-list-view {
   background-color: transparent;
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 .nautilus-window.background.csd:not(.unified) notebook {
   background-color: #272e2a;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 .nautilus-window.background.csd:not(.unified) notebook > stack {
@@ -4532,7 +4532,7 @@ popover.emoji-completion .emoji:hover {
 
 .nautilus-window.background.csd:not(.unified) notebook placesview > actionbar {
   background-color: transparent;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 .nautilus-window.background.csd:not(.unified) notebook placesview > actionbar > revealer > box {
@@ -4556,7 +4556,7 @@ popover.emoji-completion .emoji:hover {
   padding: 0;
   margin: 6px;
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
   background-color: #8da383;
   color: rgba(30, 35, 32, 0.87);
   box-shadow: 0 3px 2px -2px rgba(0, 0, 0, 0.05), 0 2px 3px -1px rgba(0, 0, 0, 0.06), 0 1px 4px 0 rgba(0, 0, 0, 0.05);
@@ -4594,7 +4594,7 @@ popover.emoji-completion .emoji:hover {
 .path-bar-box {
   transition: background-color 75ms cubic-bezier(0, 0, 0.2, 1);
   margin: 6px 0;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .path-bar-box button {
@@ -4661,7 +4661,7 @@ button:not(.suggested-action):not(.destructive-action):first-child:dir(rtl):disa
 
 .windowhandle .linked.nautilus-path-bar {
   background-color: rgba(211, 205, 195, 0.04);
-  border-radius: 12px;
+  border-radius: 0;
   margin: 6px 0;
 }
 
@@ -4707,7 +4707,7 @@ button:not(.suggested-action):not(.destructive-action):first-child:dir(rtl):disa
 
 .nautilus-window flowboxchild .icon-item-background {
   padding: 4px;
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 .nautilus-window flowboxchild:selected {
@@ -4715,7 +4715,7 @@ button:not(.suggested-action):not(.destructive-action):first-child:dir(rtl):disa
 }
 
 .nautilus-window notebook :not(treeview).view {
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 dialog.background > box.dialog-vbox.vertical > grid.horizontal > scrolledwindow.frame {
@@ -4780,7 +4780,7 @@ window.org-gnome-gedit > overlay > box.vertical > paned.gedit-side-panel-paned >
 }
 
 window.org-gnome-gedit > overlay > box.vertical > paned.gedit-side-panel-paned > box.vertical > stack > grid.horizontal > scrolledwindow {
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 window.org-gnome-gedit > overlay > box.vertical > paned.gedit-side-panel-paned stack scrolledwindow viewport.frame list.gedit-document-panel {
@@ -4812,14 +4812,14 @@ window.org-gnome-gedit > overlay > box.vertical > paned.gedit-side-panel-paned s
 
 .gedit-side-panel-paned statusbar {
   border-top: 1px solid rgba(211, 205, 195, 0.12);
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 .gedit-search-slider {
   margin: 0 6px 10px;
   padding: 6px;
   background-color: #1e2320;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.05), 0 4px 6px 0 rgba(0, 0, 0, 0.06), 0 1px 10px 0 rgba(0, 0, 0, 0.05);
 }
 
@@ -4874,7 +4874,7 @@ frame.gedit-map-frame > border:dir(rtl) {
 leaflet.unfolded > box.vertical:first-child > scrolledwindow > viewport.frame {
   background-color: #1e2320;
   color: #d3cdc3;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 window.background.csd > leaflet > box.vertical > scrolledwindow.view scrollbar slider,
@@ -4916,7 +4916,7 @@ window.background.csd > box.horizontal > box.vertical > scrolledwindow.view scro
 leaflet.unfolded > box.vertical:last-child > scrolledwindow > viewport.frame,
 leaflet.unfolded > box.vertical:last-child > stack > scrolledwindow > viewport.frame {
   background-color: rgba(211, 205, 195, 0.04);
-  border-radius: 12px;
+  border-radius: 0;
   margin: 6px;
 }
 
@@ -4938,7 +4938,7 @@ window.background.csd > box.horizontal > box.vertical > scrolledwindow.view > vi
   padding: 0;
   margin: -1px;
   color: #d3cdc3;
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 window.background.csd > leaflet > box.vertical > scrolledwindow.view > viewport.frame > stack list > row:hover,
@@ -4956,7 +4956,7 @@ window.background.csd > hdyleaflet > box.vertical > scrolledwindow.view > viewpo
 window.background.csd > box.horizontal > box.vertical > scrolledwindow.view > viewport.frame > stack list > row:selected, leaflet.unfolded > box.vertical:first-child > scrolledwindow > viewport.frame > list > row:selected {
   font-weight: 500;
   background-color: rgba(211, 205, 195, 0.04);
-  border-radius: 9px;
+  border-radius: 0;
 }
 
 window.background.csd > leaflet > box.vertical > scrolledwindow.view > viewport.frame > stack list > row:selected,
@@ -5077,23 +5077,23 @@ leaflet.unfolded > box.vertical:first-child > scrolledwindow > viewport.frame > 
  ************************/
 window.background.csd > headerbar.titlebar > leaflet > headerbar:first-child:not(:only-child),
 window.background.csd > headerbar.titlebar > hdyleaflet > headerbar:first-child:not(:only-child) {
-  border-top-left-radius: 12px;
+  border-top-left-radius: 0;
 }
 
 window.background.csd > headerbar.titlebar > leaflet > headerbar:last-child:not(:only-child),
 window.background.csd > headerbar.titlebar > hdyleaflet > headerbar:last-child:not(:only-child) {
-  border-top-right-radius: 12px;
+  border-top-right-radius: 0;
 }
 
 window.background.csd > headerbar.titlebar > leaflet > headerbar:first-child:only-child, window.background.csd > headerbar.titlebar > leaflet > headerbar:last-child:only-child,
 window.background.csd > headerbar.titlebar > hdyleaflet > headerbar:first-child:only-child,
 window.background.csd > headerbar.titlebar > hdyleaflet > headerbar:last-child:only-child {
-  border-top-right-radius: 12px;
-  border-top-left-radius: 12px;
+  border-top-right-radius: 0;
+  border-top-left-radius: 0;
 }
 
 window.background.csd > stack:not(.titlebar) > stack.background {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 window.background.csd > leaflet > stack.background,
@@ -5112,7 +5112,7 @@ window.background.csd > leaflet > stack.background > widget > box.vertical > box
 window.background.csd > hdyleaflet > stack.background > widget > box.vertical > box.vertical > scrolledwindow > viewport.frame,
 window.background.csd > box.horizontal > stack.background > widget > box.vertical > box.vertical > scrolledwindow > viewport.frame {
   background-color: #272e2a;
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 window.background.csd > leaflet > stack.background > widget > box.vertical > box.vertical > scrolledwindow > viewport.frame > box.vertical.view,
@@ -5124,7 +5124,7 @@ window.background.csd > box.horizontal > stack.background > widget > box.vertica
 window.background.csd > leaflet frame.view,
 window.background.csd > hdyleaflet frame.view,
 window.background.csd > box.horizontal frame.view {
-  border-radius: 12px;
+  border-radius: 0;
   background: none;
 }
 
@@ -5165,7 +5165,7 @@ window.background.csd stack.background clamp.medium frame > box.vertical > box.v
 
 window.background.csd stack.background clamp.medium frame > box.vertical > box.vertical:first-child > list,
 window.background.csd stack.background clamp.medium frame > box.vertical > box.vertical:first-child > list > row {
-  border-radius: 12px 12px 0 0;
+  border-radius: 0;
 }
 
 window.background.csd stack.background clamp.medium frame > box.vertical > box.vertical:last-child > list {
@@ -5174,7 +5174,7 @@ window.background.csd stack.background clamp.medium frame > box.vertical > box.v
 
 window.background.csd stack.background clamp.medium frame > box.vertical > box.vertical:last-child > list,
 window.background.csd stack.background clamp.medium frame > box.vertical > box.vertical:last-child > list > row {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 window.background.csd hdycolumn stack frame.view > stack > stack list > separator {
@@ -5182,7 +5182,7 @@ window.background.csd hdycolumn stack frame.view > stack > stack list > separato
 }
 
 dialog.background.csd > box.vertical.dialog-vbox > notebook > stack > box.horizontal > notebook > stack {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 dialog.background.csd > box.vertical.dialog-vbox > scrolledwindow > viewport.frame > list {
@@ -5198,11 +5198,11 @@ dialog.background.csd > box.vertical.dialog-vbox > scrolledwindow > viewport.fra
  ************************/
 window#gnome-system-monitor.background.csd > box.vertical > stack {
   background-color: #272e2a;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 window#gnome-system-monitor.background.csd > box.vertical > stack > box.vertical > revealer > actionbar > revealer > box {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 window#gnome-system-monitor.background:not(.csd) > box.vertical > headerbar {
@@ -5214,11 +5214,11 @@ window#gnome-system-monitor.background:not(.csd) > box.vertical > headerbar {
  ************************/
 stack > grid.vertical > scrolledwindow {
   border: none;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 stack > grid.vertical > scrolledwindow > viewport.frame list {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 stack > grid.vertical scrolledwindow.frame.emptyGrid {
@@ -5229,7 +5229,7 @@ stack > grid.vertical scrolledwindow.frame.emptyGrid {
  * Gnome Contacts *
  ******************/
 window.background.csd scrolledwindow.contacts-contact-form {
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 /************************
@@ -5240,13 +5240,13 @@ tabbox {
   background-color: rgba(211, 205, 195, 0.04);
   padding: 3px;
   margin: 3px;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 tabbox > tab button {
   min-height: 24px;
   min-width: 24px;
-  border-radius: 9999px;
+  border-radius: 0;
   border: none;
   padding: 0;
   margin-right: -6px;
@@ -5257,19 +5257,19 @@ tabbox > tab button {
  *****************/
 #weather-page,
 #weekly-forecast-frame {
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 #weather-page-content-view {
-  border-bottom-right-radius: 12px;
-  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
 }
 
 /***************
  * Gnome Music *
  ***************/
 window.background.csd box.vertical > overlay > stack.background {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 /****************
@@ -5294,24 +5294,24 @@ window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem >
 }
 
 .sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button {
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 .sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button:not(:first-child), .sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button:not(:last-child) {
-  border-top-left-radius: 9999px;
-  border-bottom-left-radius: 9999px;
-  border-top-right-radius: 9999px;
-  border-bottom-right-radius: 9999px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 .sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button.image-button:not(.text-button):first-child {
-  border-top-left-radius: 9999px;
-  border-bottom-left-radius: 9999px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
 }
 
 .sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button.image-button:not(.text-button):last-child {
-  border-top-right-radius: 9999px;
-  border-bottom-right-radius: 9999px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 .sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button > widget > box > image {
@@ -5446,7 +5446,7 @@ window.background > box > .sidebar-paned > paned > box > notebook > stack > box 
 stack.view.polari-entry-area {
   background-color: #1e2320;
   border-top: 1px solid rgba(211, 205, 195, 0.12);
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 stack:disabled.view.polari-entry-area {
@@ -5503,7 +5503,7 @@ popover.popover-selector list {
 }
 
 popover.popover-selector list row {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 popover.popover-selector list row image:dir(ltr) {
@@ -5523,7 +5523,7 @@ popover.popover-selector list row .accel:dir(rtl) {
 }
 
 omnibar.linked:not(.vertical) entry {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 omnibar:not(:hover):not(:active) entry {
@@ -5567,11 +5567,11 @@ popover.messagepopover .popover-action-area button {
 }
 
 popover.messagepopover .popover-action-area button:first-child {
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 popover.messagepopover .popover-action-area button:last-child {
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 popover.messagepopover .popover-content-area {
@@ -5661,7 +5661,7 @@ dockoverlayedge.right-edge docktab:checked {
 
 pillbox {
   background-color: #1e2320;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 layoutpane entry.search {
@@ -5785,7 +5785,7 @@ GdMainIconView.content-view {
 
 .documents-counter {
   margin: 8px;
-  border-radius: 9999px;
+  border-radius: 0;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.15), 0 4px 3px 0 rgba(0, 0, 0, 0.18), 0 1px 6px 0 rgba(0, 0, 0, 0.12);
   background-color: #8da383;
   color: rgba(30, 35, 32, 0.87);
@@ -5906,22 +5906,22 @@ box.vertical > revealer > toolbar.search-bar button > widget {
 }
 
 window.background.csd > stack > box > revealer > actionbar > revealer > box {
-  border-bottom-left-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 /*******************
  * Document Viewer *
  *******************/
 window.background.csd evview.view.content-view {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 /*********************************
  * Archive Manager (File roller) *
  *********************************/
 .background.csd > grid.horizontal > paned.horizontal > scrolledwindow {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
   background-color: #272e2a;
 }
 
@@ -5934,7 +5934,7 @@ window.background.csd evview.view.content-view {
 }
 
 .background.csd > grid.horizontal > paned.horizontal > box.vertical > scrolledwindow {
-  border-radius: 0 0 0 12px;
+  border-radius: 0;
   background-color: #1e2320;
 }
 
@@ -5942,7 +5942,7 @@ window.background.csd evview.view.content-view {
  * Terminal *
  ************/
 terminal-window decoration {
-  border-radius: 12px 12px 0 0;
+  border-radius: 0;
 }
 
 terminal-window.background.csd, terminal-window.background.csd.maximized {
@@ -5957,7 +5957,7 @@ terminal-window notebook > header > box button.flat {
   min-height: 24px;
   min-width: 24px;
   padding: 3px;
-  border-radius: 9px;
+  border-radius: 0;
 }
 
 window.background > box.vertical > box.horizontal > frame > border {
@@ -5965,7 +5965,7 @@ window.background > box.vertical > box.horizontal > frame > border {
 }
 
 window.background > box.vertical > box.horizontal > frame > scrolledwindow > viewport.frame list {
-  /* border-radius: $corner-radius; */
+  /* border-radius: 0; */
   margin: 0 6px 6px;
   background-color: #1e2320;
   color: #d3cdc3;
@@ -5974,7 +5974,7 @@ window.background > box.vertical > box.horizontal > frame > scrolledwindow > vie
 window.background > box.vertical > box.horizontal > frame > scrolledwindow > viewport.frame list > row {
   padding: 0 2px;
   margin: 2px 0;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 window.background > box.vertical > box.horizontal > frame > scrolledwindow > viewport.frame list > row:selected, window.background > box.vertical > box.horizontal > frame > scrolledwindow > viewport.frame list > row:hover {
@@ -6071,7 +6071,7 @@ box.vertical > paned.horizontal notebook widget .frame {
  * Fractal *
  ***********/
 .background.csd.main-window .sidebar.rooms-sidebar {
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 /********
@@ -6098,7 +6098,7 @@ list.categories {
 .transparent-bg + stack overlay > label {
   min-height: 24px;
   padding: 0 4px;
-  border-radius: 12px;
+  border-radius: 0;
   background-color: #1e2320;
   color: #d3cdc3;
 }
@@ -6115,23 +6115,23 @@ button.title label {
  *********/
 window.background.csd.geary-main-window > deck > overlay > box.vertical > paned.horizontal > box.sidebar.vertical,
 window#GearyMainWindow.background.csd > deck > overlay > box.vertical > paned.horizontal > box.sidebar.vertical {
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 window.background.csd.geary-main-window > deck > overlay > box.vertical > paned.horizontal > box.sidebar.vertical statusbar,
 window#GearyMainWindow.background.csd > deck > overlay > box.vertical > paned.horizontal > box.sidebar.vertical statusbar {
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 window.background.csd.geary-main-window stack#conversation_viewer,
 window#GearyMainWindow.background.csd stack#conversation_viewer {
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 window.background.csd.geary-main-window stack#conversation_viewer scrolledwindow.geary-conversation-scroller viewport.frame list.conversation-listbox,
 window#GearyMainWindow.background.csd stack#conversation_viewer scrolledwindow.geary-conversation-scroller viewport.frame list.conversation-listbox {
   background: none;
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 window.background.csd.geary-main-window stack#conversation_viewer .geary-expanded,
@@ -6189,12 +6189,12 @@ window#GearyMainWindow.background.csd stack#conversation_viewer .geary-composer-
 
 .geary-main-window.unified frame.geary-conversation-frame scrolledwindow treeview.view {
   border: 1px solid transparent;
-  border-radius: 12px;
+  border-radius: 0;
   padding: 6px;
 }
 
 .geary-main-window.unified frame.geary-conversation-frame scrolledwindow treeview.view:selected, .geary-main-window.unified frame.geary-conversation-frame scrolledwindow treeview.view:active {
-  border-radius: 12px;
+  border-radius: 0;
   background-color: #8da383;
   color: rgba(30, 35, 32, 0.87);
 }
@@ -6211,12 +6211,12 @@ window#GearyMainWindow.background.csd stack#conversation_viewer .geary-composer-
 }
 
 .geary-main-window.unified geary-conversation-viewer#conversation_viewer list.background.conversation-listbox.content > row.activatable:first-child {
-  border-top-left-radius: 8px;
-  border-top-right-radius: 8px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
 }
 
 .geary-main-window.unified geary-conversation-viewer#conversation_viewer list.background.conversation-listbox.content .geary-attachment-pane {
-  border-radius: 0 0 8px 8px;
+  border-radius: 0;
 }
 
 .geary-main-window.unified geary-conversation-viewer#conversation_viewer list.background.conversation-listbox.content .geary-attachment-pane actionbar.background {
@@ -6224,7 +6224,7 @@ window#GearyMainWindow.background.csd stack#conversation_viewer .geary-composer-
 }
 
 .geary-main-window.unified geary-conversation-viewer#conversation_viewer list.background.conversation-listbox.content .geary-attachment-pane actionbar.background > revealer > box {
-  border-radius: 0 0 6px 6px;
+  border-radius: 0;
 }
 
 /**************
@@ -6242,7 +6242,7 @@ window.background.csd > stack > grid > scrolledwindow > viewport > box > frame >
 
 window.background.csd > stack > box > box > list,
 window.background.csd > stack > box > stack > scrolledwindow > viewport > list {
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 window.background.csd > stack > box > .sidebar > scrolledwindow > viewport > list {
@@ -6253,16 +6253,16 @@ window.background.csd > stack > box > .sidebar > scrolledwindow > viewport > lis
  * Dialogs *
  ***********/
 dialog.background.csd > box.vertical.dialog-vbox > grid.horizontal > scrolledwindow.frame > viewport.frame list:first-child {
-  border-radius: 0 0 0 12px;
+  border-radius: 0;
 }
 
 dialog.background.csd > box.vertical.dialog-vbox > grid.horizontal > scrolledwindow.frame > viewport.frame list:last-child {
-  border-radius: 0 0 12px 0;
+  border-radius: 0;
 }
 
 dialog.background.csd > box.vertical.dialog-vbox > stack > scrolledwindow,
 dialog.background.csd > box.vertical.dialog-vbox > stack > stack > scrolledwindow {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
   background-color: #272e2a;
 }
 
@@ -6272,7 +6272,7 @@ dialog.background.csd > box.vertical.dialog-vbox > stack > stack > scrolledwindo
 }
 
 dialog.background.csd > box.vertical.dialog-vbox > stack > scrolledwindow > viewport.frame > list {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 dialog.background.csd > box.vertical.dialog-vbox > stack > scrolledwindow > viewport.frame > list row.activatable:not(:hover):not(:selected):not(:active) {
@@ -6280,19 +6280,19 @@ dialog.background.csd > box.vertical.dialog-vbox > stack > scrolledwindow > view
 }
 
 dialog.background.csd > box.vertical.dialog-vbox > stack toolbar.toolbar {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 dialog.background.csd > box.vertical.dialog-vbox > notebook > stack {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 dialog.background.csd stack scrolledwindow.frame {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 dialog.background.csd stack scrolledwindow.frame textview.view {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 dialog.background.csd stack scrolledwindow.frame textview.view > text {
@@ -6300,7 +6300,7 @@ dialog.background.csd stack scrolledwindow.frame textview.view > text {
 }
 
 dialog.background.csd stack scrolledwindow viewport.frame.view {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 window.background.csd.unified {
@@ -6318,7 +6318,7 @@ window.background.csd.unified > decoration-overlay {
 window.background.csd.unified,
 window.background.csd.unified > decoration,
 window.background.csd.unified > decoration-overlay {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 window.background.csd.unified.tiled > decoration-overlay, window.background.csd.unified.tiled-top > decoration-overlay, window.background.csd.unified.tiled-right > decoration-overlay, window.background.csd.unified.tiled-bottom > decoration-overlay, window.background.csd.unified.tiled-left > decoration-overlay, window.background.csd.unified.maximized > decoration-overlay, window.background.csd.unified.fullscreen > decoration-overlay {
@@ -6396,7 +6396,7 @@ button.flat.tilix-small-button {
  * Ubitquity *
  *************/
 #live_installer .menubar progressbar trough {
-  border-radius: 4px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.12);
 }
 
@@ -6406,12 +6406,12 @@ button.flat.tilix-small-button {
 .meld-notebook,
 .meld-notebook > stack {
   background: none;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 .meld-notebook-child {
   background-color: #272e2a;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 statusbar.meld-status-bar {
@@ -6431,7 +6431,7 @@ window.background > box.vertical > scrolledwindow > widget toolbar button {
 }
 
 window.background > box.vertical > scrolledwindow > widget toolbar button {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 /************
@@ -6444,7 +6444,7 @@ window.background.chromium {
 
 window.background.chromium headerbar.titlebar {
   padding: 0 12px;
-  /* border-radius: $corner-radius $corner-radius 0 0; */
+  /* border-radius: 0; */
 }
 
 window.background.chromium headerbar.titlebar button.toggle {
@@ -6551,7 +6551,7 @@ window.background.chromium menu menuitem:hover {
 #MozillaGtkWidget > widget > entry,
 #MozillaGtkWidget > widget > button > button {
   border: 1px solid #434a4e;
-  border-radius: 12px;
+  border-radius: 0;
   box-shadow: none;
 }
 
@@ -6717,7 +6717,7 @@ scrolledwindow#DialogNotebook > viewport.frame > notebook.frame button.close-but
 
 #InKscapeCanvas {
   background-color: #272e2a;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 /***********
@@ -6752,7 +6752,7 @@ window.background.csd > box.vertical > overlay > stack > box.vertical > box.hori
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > list > row.activatable,
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > scrolledwindow > viewport.frame > list > row.activatable,
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > box.vertical > stack > scrolledwindow > viewport.frame > list > row.activatable {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 dialog-host > floating-sheet > sheet > widget.response-area {
@@ -6798,7 +6798,7 @@ UnityDecoration {
 UnityDecoration .top {
   padding: 0 2px;
   border-style: none;
-  border-radius: 12px 12px 0 0;
+  border-radius: 0;
   box-shadow: inset 0 1px rgba(211, 205, 195, 0.1);
   background-color: #1e2320;
   color: #d3cdc3;
@@ -6991,7 +6991,7 @@ PanelApplet.wnck-applet .wnck-pager:selected {
 
 #MatePanelPopupWindow {
   border: 1px solid rgba(30, 35, 32, 0.2);
-  border-radius: 13px;
+  border-radius: 0;
   box-shadow: inset 0 1px rgba(211, 205, 195, 0.1);
   background-color: #1e2320;
 }
@@ -7037,7 +7037,7 @@ na-tray-applet {
 
 .mate-panel-applet-slider {
   border: 1px solid rgba(30, 35, 32, 0.2);
-  border-radius: 13px;
+  border-radius: 0;
   box-shadow: inset 0 1px rgba(211, 205, 195, 0.1);
   background-color: #1e2320;
 }
@@ -7156,7 +7156,7 @@ na-tray-applet {
  * CAJA File manager *
  *********************/
 .caja-navigation-window button.toggle.image-button {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .caja-pathbar button {
@@ -7188,13 +7188,13 @@ na-tray-applet {
 }
 
 .caja-canvas-item {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .caja-desktop.view .entry,
 .caja-navigation-window .view .entry {
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.04);
   background-image: none;
   color: #d3cdc3;
@@ -7292,7 +7292,7 @@ na-tray-applet {
 /* mate-screensaver lock dialog */
 .lock-dialog {
   border: 1px solid rgba(30, 35, 32, 0.2);
-  border-radius: 13px;
+  border-radius: 0;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.15), 0 4px 3px 0 rgba(0, 0, 0, 0.18), 0 1px 6px 0 rgba(0, 0, 0, 0.12), inset 0 1px rgba(211, 205, 195, 0.1);
   background-color: #1e2320;
 }
@@ -7307,7 +7307,7 @@ na-tray-applet {
 
 /* multimedia OSD */
 MsdOsdWindow.background.osd {
-  border-radius: 12px;
+  border-radius: 0;
   background-color: rgba(44, 52, 58, 0.9);
   color: #d3cdc3;
 }
@@ -7331,7 +7331,7 @@ MsdOsdWindow.background.osd .progressbar {
 
 .budgie-settings-window list.sidebar {
   background: none;
-  border-radius: 0 0 0 12px;
+  border-radius: 0;
 }
 
 .budgie-settings-window buttonbox.inline-toolbar {
@@ -7339,14 +7339,14 @@ MsdOsdWindow.background.osd .progressbar {
 }
 
 .budgie-settings-window buttonbox.inline-toolbar button {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .budgie-popover {
   border: none;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.15), 0 4px 3px 0 rgba(0, 0, 0, 0.18), 0 1px 6px 0 rgba(0, 0, 0, 0.12);
   background-color: #1e2320;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .budgie-popover frame.container {
@@ -7382,7 +7382,7 @@ MsdOsdWindow.background.osd .progressbar {
 .budgie-popover scrolledwindow.sidebar:not(.categories) {
   background-color: rgba(211, 205, 195, 0.04);
   border-right: none;
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 .budgie-popover scrolledwindow.sidebar:not(.categories) list > row.activatable {
@@ -7404,7 +7404,7 @@ MsdOsdWindow.background.osd .progressbar {
 
 .budgie-popover.bottom scrolledwindow.sidebar:not(.categories) {
   padding-top: 12px;
-  border-top-left-radius: 12px;
+  border-top-left-radius: 0;
   border-bottom-left-radius: 0;
 }
 
@@ -7449,7 +7449,7 @@ MsdOsdWindow.background.osd .progressbar {
 }
 
 .budgie-popover.budgie-menu list.left-overlay-menu {
-  border-radius: 12px;
+  border-radius: 0;
   background-color: #272e2a;
   padding: 6px;
   margin: 6px;
@@ -7458,7 +7458,7 @@ MsdOsdWindow.background.osd .progressbar {
 }
 
 .budgie-popover.budgie-menu list.left-overlay-menu > row.activatable {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .budgie-popover.budgie-menu list.left-overlay-menu > row.activatable:not(:last-child) {
@@ -7466,7 +7466,7 @@ MsdOsdWindow.background.osd .progressbar {
 }
 
 .budgie-popover.budgie-menu list.left-overlay-menu > row.activatable button.menuitem {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .budgie-popover.budgie-menu .budgie-menu-footer {
@@ -7476,11 +7476,11 @@ MsdOsdWindow.background.osd .progressbar {
 
 .budgie-popover.budgie-menu .budgie-menu-footer button.flat {
   padding: 3px;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .budgie-popover.budgie-menu .budgie-menu-footer button.flat.image-button {
-  border-radius: 9999px;
+  border-radius: 0;
   padding: 6px;
   min-height: 16px;
   min-width: 16px;
@@ -7498,7 +7498,7 @@ MsdOsdWindow.background.osd .progressbar {
 .budgie-popover.user-menu > frame.container > box.vertical row.activatable:first-child {
   margin-bottom: 0;
   outline-width: 0;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .budgie-popover.user-menu > frame.container > box.vertical row.activatable:first-child button.indicator-item {
@@ -7595,7 +7595,7 @@ MsdOsdWindow.background.osd .progressbar {
   min-height: 24px;
   min-width: 24px;
   padding: 0;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .budgie-panel {
@@ -7614,43 +7614,43 @@ MsdOsdWindow.background.osd .progressbar {
 }
 
 .top .budgie-panel.dock-mode {
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
 }
 
 .bottom .budgie-panel.dock-mode {
-  border-radius: 12px 12px 0 0;
+  border-radius: 0;
 }
 
 .bottom .budgie-panel.dock-mode .icon-tasklist > box > revealer:first-child > button.launcher {
-  border-top-left-radius: 12px;
+  border-top-left-radius: 0;
 }
 
 .bottom .budgie-panel.dock-mode .icon-tasklist > box > revealer:last-child > button.launcher {
-  border-top-right-radius: 12px;
+  border-top-right-radius: 0;
 }
 
 .left .budgie-panel.dock-mode {
-  border-radius: 0 12px 12px 0;
+  border-radius: 0;
 }
 
 .left .budgie-panel.dock-mode .icon-tasklist .launcher:first-child {
-  border-top-right-radius: 12px;
+  border-top-right-radius: 0;
 }
 
 .left .budgie-panel.dock-mode .icon-tasklist .launcher:last-child {
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 .right .budgie-panel.dock-mode {
-  border-radius: 12px 0 0 12px;
+  border-radius: 0;
 }
 
 .right .budgie-panel.dock-mode .icon-tasklist .launcher:first-child {
-  border-top-left-radius: 12px;
+  border-top-left-radius: 0;
 }
 
 .right .budgie-panel.dock-mode .icon-tasklist .launcher:last-child {
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 .budgie-panel button {
@@ -7923,7 +7923,7 @@ frame.raven-frame > border {
 .raven .powerstrip button {
   margin: 2px 0 1px;
   padding: 11px;
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 .raven .option-subtitle {
@@ -7962,7 +7962,7 @@ frame.raven-frame > border {
 .raven levelbar,
 .raven levelbar trough,
 .raven levelbar block {
-  border-radius: 9999px;
+  border-radius: 0;
 }
 
 calendar.raven-calendar {
@@ -7971,7 +7971,7 @@ calendar.raven-calendar {
 }
 
 calendar.raven-calendar:selected {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .raven-mpris {
@@ -7990,7 +7990,7 @@ calendar.raven-calendar:selected {
 image.raven-mpris {
   background-color: rgba(211, 205, 195, 0.12);
   color: rgba(211, 205, 195, 0.7);
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .raven-notifications-view > .raven-background > viewport.frame {
@@ -8016,7 +8016,7 @@ image.raven-mpris {
   padding: 6px;
   padding-left: 12px;
   margin: 3px;
-  border-radius: 12px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.04);
 }
 
@@ -8052,13 +8052,13 @@ image.raven-mpris {
 .drop-shadow {
   margin: 5px 9px;
   padding: 6px;
-  border-radius: 12px;
+  border-radius: 0;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.15), 0 4px 3px 0 rgba(0, 0, 0, 0.18), 0 1px 6px 0 rgba(0, 0, 0, 0.12), inset 0 1px rgba(211, 205, 195, 0.1);
   background-color: #1e2320;
 }
 
 .drop-shadow .linked > button {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .budgie-session-dialog,
@@ -8080,7 +8080,7 @@ image.raven-mpris {
 .budgie-polkit-dialog > decoration,
 .budgie-run-dialog.background,
 .budgie-run-dialog > decoration {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .budgie-session-dialog > decoration,
@@ -8110,13 +8110,13 @@ image.raven-mpris {
 .budgie-session-dialog .linked.horizontal > button:first-child,
 .budgie-polkit-dialog .linked.horizontal > button:first-child,
 .budgie-run-dialog .linked.horizontal > button:first-child {
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 .budgie-session-dialog .linked.horizontal > button:last-child,
 .budgie-polkit-dialog .linked.horizontal > button:last-child,
 .budgie-run-dialog .linked.horizontal > button:last-child {
-  border-bottom-right-radius: 12px;
+  border-bottom-right-radius: 0;
 }
 
 .budgie-polkit-dialog .message {
@@ -8200,7 +8200,7 @@ wnck-pager:selected {
 }
 
 XfdesktopIconView.view {
-  border-radius: 12px;
+  border-radius: 0;
   background-color: transparent;
   color: #d3cdc3;
 }
@@ -8214,7 +8214,7 @@ XfdesktopIconView.view .rubberband {
 }
 
 window#whiskermenu-window {
-  border-radius: 12px;
+  border-radius: 0;
   background-color: transparent;
   border: none;
 }
@@ -8224,7 +8224,7 @@ window#whiskermenu-window entry.search:focus {
 }
 
 window#whiskermenu-window > frame > border {
-  border-radius: 12px;
+  border-radius: 0;
   padding: 6px 8px 6px 9px;
   margin: 6px;
   border: none;
@@ -8253,11 +8253,11 @@ window#whiskermenu-window box.categories > button.radio:checked:hover, window#wh
 window#whiskermenu-window scrolledwindow.frame {
   padding: 3px;
   background-color: #272e2a;
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 window#whiskermenu-window scrolledwindow.frame treeview.view {
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 window#whiskermenu-window scrolledwindow.frame treeview.view:not(:hover):not(:selected) {
@@ -8276,7 +8276,7 @@ window#whiskermenu-window .title-area > .commands-area > button.flat.command-but
 
 #XfceNotifyWindow {
   background-color: #272e2a;
-  border-radius: 12px;
+  border-radius: 0;
   border: none;
   box-shadow: none;
 }
@@ -8290,7 +8290,7 @@ window#whiskermenu-window .title-area > .commands-area > button.flat.command-but
 }
 
 dialog.xfsm-logout-dialog {
-  border-radius: 12px;
+  border-radius: 0;
   background-color: rgba(35, 42, 46, 0.97);
   border: none;
   box-shadow: none;
@@ -8298,7 +8298,7 @@ dialog.xfsm-logout-dialog {
 
 #xfwm-tabwin {
   padding: 12px;
-  border-radius: 12px;
+  border-radius: 0;
   -xfwmtabwinwidget-icon-size: 64px;
   -xfwmtabwinwidget-preview-size: 64px;
 }
@@ -8338,7 +8338,7 @@ dialog.xfsm-logout-dialog {
 window.background.csd.thunar > grid.horizontal
 > paned.horizontal
 > scrolledwindow.frame.sidebar.shortcuts-pane {
-  border-bottom-left-radius: 12px;
+  border-bottom-left-radius: 0;
 }
 
 menubar.-vala-panel-appmenu-private,
@@ -8403,7 +8403,7 @@ menubar.-vala-panel-background > menuitem:disabled {
 #shutdown_dialog,
 #restart_dialog {
   margin: 8px;
-  border-radius: 12px;
+  border-radius: 0;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.15), 0 4px 3px 0 rgba(0, 0, 0, 0.18), 0 1px 6px 0 rgba(0, 0, 0, 0.12), inset 0 1px rgba(211, 205, 195, 0.1);
   background-color: #1e2320;
 }
@@ -8471,17 +8471,17 @@ menubar.-vala-panel-background > menuitem:disabled {
 }
 
 .nemo-window .primary-toolbar .path-bar.linked:not(.vertical) > button.slider-button {
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 .nemo-window .primary-toolbar .path-bar.linked:not(.vertical) > button.slider-button:first-child {
-  border-top-left-radius: 12px;
-  border-bottom-left-radius: 12px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
 }
 
 .nemo-window .primary-toolbar .path-bar.linked:not(.vertical) > button.slider-button:last-child {
-  border-top-right-radius: 12px;
-  border-bottom-right-radius: 12px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 .nemo-window .primary-toolbar button:not(.text-button):not(.image-button) {
@@ -8502,7 +8502,7 @@ menubar.-vala-panel-background > menuitem:disabled {
 }
 
 .nemo-window .nemo-window-pane widget.entry {
-  border-radius: 6px;
+  border-radius: 0;
   background-color: rgba(211, 205, 195, 0.04);
 }
 
